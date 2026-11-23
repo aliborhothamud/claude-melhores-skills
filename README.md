@@ -539,8 +539,11 @@ npx hyperframes skills update slideshow   # uma das sob demanda
 > | `ui-demo` | **Grava a tela do seu app** e devolve vídeo de demo com cursor visível e ritmo natural, dirigindo o Playwright | GIF pro README, captura pro post, tutorial da interface | 🔧 | [affaan-m/ECC](https://github.com/affaan-m/ECC) |
 | [NVIDIA/skillspector](https://github.com/NVIDIA/skillspector) | `skill-inspector` + o scanner SkillSpector | Apache-2.0 | `npx skills add NVIDIA/skillspector -g` · CLI: `uv tool install git+https://github.com/NVIDIA/skillspector.git` |
 > | `brag` | Projeto pronto vira **vídeo de lançamento** curto e compartilhável (motor HyperFrames). Lê o código do projeto direto: não precisa de URL no ar nem screenshot | "faz um vídeo de lançamento", mostrar o que você construiu | 🔧 | [latent-spaces/brag](https://github.com/latent-spaces/brag) |
+> | `video-de-lancamento` | Vídeo de lançamento com **direção de arte premium**: a interface real do app se transforma, texto na batida da música, 16:9 e 9:16. Estuda 1 a 3 vídeos de referência quadro a quadro antes de criar (motor HyperFrames) | lançar app ou feature em vídeo a partir de prints, música e uma referência que você ama | 🔧 | [Matheus Gobbi](https://matheusgobbi.com) |
 
 > ⚠️ **`brag` — atenção à licença da trilha:** o código da skill é MIT, mas ela vem com **faixas de música de terceiro** (~13 MB) que **não** são cobertas por essa licença — o próprio README do projeto pede pra verificar e documentar os termos antes de publicar ou redistribuir. Se o vídeo for a público, troque por trilha própria ou confirme a licença na fonte.
+
+> ℹ️ **`video-de-lancamento`** não está no GitHub e o autor não declarou licença: baixe o zip direto no site dele e não redistribua. **Qual dos 2 usar:** referência + música + acabamento premium → `video-de-lancamento`; rápido, direto do código, sem print → `brag`.
 
 ---
 
@@ -797,6 +800,7 @@ Toda skill acima é obra dos autores abaixo. Este catálogo só organiza e recom
 | [shadcn/improve](https://github.com/shadcn/improve) | Consultor read-only que escreve plano pra outro agente executar | MIT | `npx skills add https://github.com/shadcn/improve --skill improve` |
 | [tryopendata/skills](https://github.com/tryopendata/skills) | `svg-design` — logo e ícone escritos direto em SVG | MIT | `/plugin marketplace add tryopendata/skills` |
 | [latent-spaces/brag](https://github.com/latent-spaces/brag) | Projeto pronto → vídeo de lançamento | MIT *(a trilha inclusa é de terceiro — ver aviso na seção Vídeo)* | `npx skills add https://github.com/latent-spaces/brag --skill brag` |
+| [matheusgobbi.com](https://matheusgobbi.com) | `video-de-lancamento` — vídeo de lançamento premium (Matheus Gobbi) | não declarada *(só link; não redistribuir)* | baixar o zip no site e descompactar em `~/.claude/skills/video-de-lancamento/` |
 | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | Deck HTML animado; converte PPT/PPTX | MIT | `npx skills add https://github.com/zarazhangrui/frontend-slides --skill frontend-slides` |
 | [raphaelsalaja/skill](https://github.com/raphaelsalaja/skill) | 3 auditoras de motion (12 princípios, AnimatePresence, pseudo-elementos) | ⚠️ sem licença declarada | `npx skills add https://github.com/raphaelsalaja/skill --skill <skill>` |
 | [0xdesign/design-plugin](https://github.com/0xdesign/design-plugin) | `design-lab` — 5 variações de UI + plano | ⚠️ sem licença declarada | `npx skills add https://github.com/0xdesign/design-plugin --skill design-lab` |
