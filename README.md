@@ -157,6 +157,17 @@ sudo xcrun mcp-server allow-folder ~/seus-projetos --always
 >
 > ⚠️ **Licença do Xcode pendente quebra mais que o Xcode:** `/usr/bin/python3` e `git` passam pelo `xcrun`. Um hook que chame `python3` com `onFailure: block` trava todo comando Bash até a licença ser aceita. Use caminho completo para o Python dos hooks.
 
+🧩 **Plugin, não skill: [app-store-compliance](https://github.com/mjmirza/app-store-compliance)** (Mirza Iqbal, licença OpenRoots ORA 2.3: grátis abaixo de US$ 20 mi de receita anual). Auditoria pré-envio de app iOS e Android contra as regras de rejeição da App Store e do Google Play: 128 padrões, prazos de lei por país, plano de correção. Traz 2 skills (`app-store-compliance`, `/app-store-audit`) e um hook que bloqueia o comando de envio às lojas quando o scan acha risco crítico (`APP_STORE_GUARD_OK=1` passa por cima). 🔧 Só Claude Code.
+
+**Quando usar:** antes de mandar um app para a App Store ou o Play, ou depois de uma rejeição na Resolution Center / Play Console.
+
+```bash
+claude plugin marketplace add mjmirza/app-store-compliance
+claude plugin install app-store-compliance@app-store-compliance-marketplace
+```
+
+> ⚠️ Em Expo/React Native sem a pasta `ios/` gerada (prebuild), o scan não enxerga o lado iOS.
+
 ---
 
 <a id="grp-fluxo"></a>
@@ -798,6 +809,7 @@ Toda skill acima é obra dos autores abaixo. Este catálogo só organiza e recom
 | [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | Engenharia reversa de vídeo tomada por tomada + plano de remake | Apache-2.0 | `pip install "rea-video[ocr] @ git+https://github.com/JuneYaooo/rea-video"` + copiar `skills/rea-video/` |
 | [jordanrendric/claude-video-vision](https://github.com/jordanrendric/claude-video-vision) | Plugin: o Claude assiste vídeo (frames + fala transcrita) | MIT | `/plugin marketplace add https://github.com/jordanrendric/claude-video-vision` + `/plugin install claude-video-vision` |
 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 9 skills que transformam um repo em grafo de conhecimento + painel web | MIT | `/plugin marketplace add Egonex-AI/Understand-Anything` e `/plugin install understand-anything` |
+| [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | Plugin: auditoria pré-envio App Store / Google Play + hook que trava envio com risco crítico | OpenRoots ORA 2.3 | `claude plugin marketplace add mjmirza/app-store-compliance` + `claude plugin install app-store-compliance@app-store-compliance-marketplace` |
 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 2 de 177: forecast com TimesFM e baseline com statsmodels | MIT *(pesos do TimesFM 2.5: Apache-2.0; os do 3.0 são não comerciais)* | `npx skills add https://github.com/K-Dense-AI/scientific-agent-skills --skill <skill>` |
 | [shadcn/improve](https://github.com/shadcn/improve) | Consultor read-only que escreve plano pra outro agente executar | MIT | `npx skills add https://github.com/shadcn/improve --skill improve` |
 | [tryopendata/skills](https://github.com/tryopendata/skills) | `svg-design` — logo e ícone escritos direto em SVG | MIT | `/plugin marketplace add tryopendata/skills` |
