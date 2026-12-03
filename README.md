@@ -1,6 +1,6 @@
 # 🧩 claude-melhores-skills
 
-**Curadoria em português das melhores _skills_ pro [Claude](https://claude.com)** — **~273 skills curadas em 23 frentes de trabalho**: o que instalar, pra que serve e quando usar. Funciona no Claude Code, no Claude.ai (web/apps) e no Cowork (veja a [matriz de compatibilidade](#-onde-cada-skill-funciona)). Anos de "qual skill presta?" resolvidos numa lista só.
+**Curadoria em português das melhores _skills_ pro [Claude](https://claude.com)** — **~274 skills curadas em 23 frentes de trabalho**: o que instalar, pra que serve e quando usar. Funciona no Claude Code, no Claude.ai (web/apps) e no Cowork (veja a [matriz de compatibilidade](#-onde-cada-skill-funciona)). Anos de "qual skill presta?" resolvidos numa lista só.
 
 > [!IMPORTANT]
 > Este repo é um **catálogo**, não um re-host. Cada skill aponta pro **repositório original do autor** — o crédito, o código e a licença são de quem criou. Você instala **direto da fonte**. Aqui mora só a curadoria (o que vale a pena e por quê).
@@ -34,7 +34,7 @@
 | 🧭 [Entender codebase](#grp-entender) | 9 | transformar um repo num grafo navegável e tirar dúvida sobre ele |
 | 📈 [Dados & forecasting](#grp-dados) | 2 | forecast de série temporal com intervalo e baseline explicável |
 | 🔎 [Research & meta](#grp-research) | 5 | pesquisa, prompt, fábrica de skills |
-| ✨ [Autorais](#grp-autorais) | 2 | ⭐ escritas por mim, publicadas aqui |
+| ✨ [Autorais](#grp-autorais) | 3 | ⭐ escritas por mim, publicadas aqui |
 
 > **Onde funciona:** 🟢 = qualquer Claude (Code · Web · Cowork) · 🔧 = precisa de ambiente (Code/Cowork). Detalhe na [matriz de compatibilidade](#-onde-cada-skill-funciona).
 
@@ -98,6 +98,7 @@ Mas **rodar em todo lugar ≠ funcionar em todo lugar** — depende do que a ski
 | **Entender codebase** (understand-*) | ✅ | ❌ | ⚠️ |
 | **Forecast com modelo local** (timesfm-forecasting) | ✅ | ❌ | ⚠️ |
 | **Estatística em Python** (statsmodels) | ✅ | ⚠️ | ✅ |
+| **Painel sintético com LLM** (llm-purchase-intent: chama o CLI `claude` + embedding local) | ✅ | ❌ | ⚠️ |
 | **Economia de token — instrução pura** (caveman, help, commit, review) | ✅ | ✅ | ✅ |
 | **Código enxuto** (ponytail) | ✅ | ✅ | ✅ |
 | **Economia de token — com hook/script/subagente** (compress, cavecrew, stats, TokenEconomizer) | ✅ | ❌ | ⚠️ |
@@ -778,6 +779,7 @@ Skills escritas por mim, publicadas **aqui mesmo** — copie a pasta pro seu `~/
 |---|---|---|---|---|
 | [`lighthouse-95`](skills/lighthouse-95/SKILL.md) | Levar um site a **95+ em todas as categorias do Lighthouse** (mobile E desktop): loop medir→identificar a causa exata no JSON→corrigir→re-medir, playbook de fixes (font instancing/subsetting, LCP, TBT, CSS crítico, a11y) e armadilhas que custam rounds (deploy stale, preload guloso, variância) | site com nota baixa no Lighthouse, FCP/LCP/TBT/CLS ruins | 🔧 | este repo |
 | [`design-por-referencia`](skills/design-por-referencia/SKILL.md) | **Método anti-vibe-coding pra landings de nível agência**: referências premiadas screenshotadas por seção → prancheta de fotos → 2-3 direções com animação-assinatura → estrutura de landing comprovada → gates de qualidade. O dono só vota e aprova | landing/site "com cara de IA", redesign premium, construir landing a partir de um site de referência | 🔧 | [aliborhothamud/design-por-referencia-skill](https://github.com/aliborhothamud/design-por-referencia-skill) ⭐ AUTORAL, MIT |
+| [`llm-purchase-intent`](skills/llm-purchase-intent/SKILL.md) | **Intenção de compra com painel sintético de IA** pelo método SSR (Maier et al. 2025, PyMC Labs + Colgate-Palmolive): 100 personas sorteadas do seu público respondem em texto livre a cada conceito de produto, preço ou plano; o texto vira nota de 1 a 5 por similaridade com frases-âncora. Compara conceitos lado a lado (pareado, com intervalo de confiança) e levanta objeções e o que faria a pessoa comprar. Ordena ideias, não prevê conversão | testar preço, plano pago, paywall ou assinatura antes de ter cliente para perguntar; "qual conceito converte mais" | 🔧 | [aliborhothamud/llm-purchase-intent](https://github.com/aliborhothamud/llm-purchase-intent) ⭐ AUTORAL, MIT |
 
 ```bash
 # instalar a lighthouse-95:
@@ -786,6 +788,9 @@ curl -o ~/.claude/skills/lighthouse-95/SKILL.md https://raw.githubusercontent.co
 
 # instalar a design-por-referencia (repo próprio):
 npx skills add aliborhothamud/design-por-referencia-skill -g
+
+# instalar a llm-purchase-intent (repo próprio; precisa de Python 3 e do CLI claude):
+npx skills add aliborhothamud/llm-purchase-intent -g
 ```
 
 ---
