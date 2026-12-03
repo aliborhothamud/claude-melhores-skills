@@ -32,7 +32,8 @@
 | 🔍 [Auditoria & higiene](#grp-auditoria) | 9 | achar o bug antes do usuário — e manter o próprio setup enxuto |
 | 🧪 [QA & testes](#grp-qa) | 21 | E2E, API, mobile, a11y, flaky, triagem de falha e teste do próprio agente de IA |
 | 🧭 [Entender codebase](#grp-entender) | 9 | transformar um repo num grafo navegável e tirar dúvida sobre ele |
-| 📈 [Dados & forecasting](#grp-dados) | 2 | forecast de série temporal com intervalo e baseline explicável |
+| 📈 [Dados, pesquisa & saúde](#grp-dados) | 24 | forecast, análise e gráfico em Python, pesquisa acadêmica e farmacologia |
+| 🔬 [Engenharia reversa de software](#grp-software-reverso) | 1 | entender como um app ou binário faz o que faz |
 | 🔎 [Research & meta](#grp-research) | 5 | pesquisa, prompt, fábrica de skills |
 | ✨ [Autorais](#grp-autorais) | 3 | ⭐ escritas por mim, publicadas aqui |
 
@@ -577,6 +578,18 @@ Instalar: `pip install "rea-video[ocr] @ git+https://github.com/JuneYaooo/rea-vi
 
 ---
 
+## 🔬 Engenharia reversa de software — `morluto/rea`
+<a id="grp-software-reverso"></a>
+Desmonta app nativo, Electron/JS, pacote, firmware ou página web até o binário para explicar como uma feature funciona, por [morluto](https://github.com/morluto/rea) (MIT). — 🔧 **precisa de ambiente** (Node + o MCP `rea`)
+
+| Skill | O que faz | Quando usar | Onde |
+|---|---|---|---|
+| `reverse-engineer-anything` | Decompila, compara versões, captura comportamento em execução e guia uma reconstrução | "como esse app faz X?", "o que mudou nessa versão?" | 🔧 |
+
+Instalar: `npx rea-agents setup` (registra o MCP e a skill) ou, no Claude Code, `/plugin marketplace add morluto/rea`. A skill sozinha é só instrução: sem o MCP, ela explica o que falta. Não confundir com a `rea-video` (vídeo).
+
+---
+
 <a id="grp-carrossel"></a>
 ## 🖼️ Carrossel renderizado — suíte `tenfoldmarc/carousel-suite-skill`
 Tópico → copy aprovada → **PNGs 1080×1440** (Instagram 4:5) renderizados com Puppeteer num template HTML da sua marca (4 skills, por [@tenfoldmarc](https://github.com/tenfoldmarc/carousel-suite-skill)). O primeiro `/carousel` roda um setup de ~10 min: nome, @, nicho, voz, paleta, fontes, personagens e 3 slides-modelo (capa, conteúdo, CTA) que você aprova um a um. Depois disso, todo carrossel sai do mesmo template. — 🔧 **todas precisam de ambiente** (Node ≥18 + Puppeteer)
@@ -740,18 +753,59 @@ Pacote de QA bem acima da média: cada skill diz o que **não** é e pra qual ma
 ---
 
 <a id="grp-dados"></a>
-## 📈 Dados & forecasting — `K-Dense-AI/scientific-agent-skills`
+## 📈 Dados, pesquisa & saúde — `K-Dense-AI/scientific-agent-skills`
 
-**2 de 177** skills do pacote científico da [K-Dense](https://github.com/K-Dense-AI/scientific-agent-skills) (MIT; o antigo `claude-scientific-skills`). O resto é bio, química, física e clínica. Estas duas cobrem **forecast de verdade**, além da média móvel.
+**24 de 177** skills do pacote científico da [K-Dense](https://github.com/K-Dense-AI/scientific-agent-skills) (MIT; o antigo `claude-scientific-skills`). O resto é bio, química, física e clínica de nicho. Instale uma por uma: `npx skills add https://github.com/K-Dense-AI/scientific-agent-skills --skill <skill> -g`.
+
+### Forecast
 
 | Skill | Pra que serve | Quando usar | Onde | Fonte |
 |---|---|---|---|---|
 | `timesfm-forecasting` | Forecast **zero-shot** de série temporal com o **TimesFM**, do Google: prepara o CSV, devolve **quantis** (não só a média), aceita covariáveis e avalia com janela móvel | projetar vendas, demanda ou qualquer série com intervalo de confiança | 🔧 | [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) |
 | `statsmodels` | **Baseline clássico e explicável**: OLS, GLM, ARIMA/SARIMAX/ETS, regressão com erro HAC, efeito marginal e diagnóstico | "qual o driver disso?", "a série é estacionária?", baseline pra comparar com o forecast de IA | 🟢 | [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) |
 
+### Dados
+
+| Skill | Pra que serve | Quando usar | Onde | Fonte |
+|---|---|---|---|---|
+| `polars` | DataFrame rápido com consulta preguiçosa, streaming fora da memória e migração de pandas | ETL pesado em CSV/Parquet, "o pandas tá lento" | 🔧 | [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) |
+| `seaborn` | Gráfico estatístico rápido (distribuição, relação, categoria, heatmap) com a incerteza explícita | gráfico exploratório | 🔧 | [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) |
+| `matplotlib` | Controle fino de cada elemento do gráfico; export PNG/PDF/SVG | gráfico sob medida | 🔧 | [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) |
+| `scientific-visualization` | Figura honesta e acessível: painéis, incerteza, dado faltante, contraste de cor | gráfico que vai pra deck, artigo ou post | 🔧 | [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) |
+| `scikit-learn` | Machine learning clássico: classificação, regressão, clustering, pipeline e avaliação | segmentar usuário, prever churn | 🔧 | [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) |
+| `shap` | Explica quanto cada variável pesou na previsão de um modelo | "por que o modelo disse isso?" | 🔧 | [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) |
+| `pymc` | Modelo bayesiano (hierárquico, MCMC) com checagem preditiva | pouca amostra, A/B bayesiano | 🔧 | [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) |
+| `statistical-analysis` | Análise guiada: escolhe o teste, confere premissas, tamanho de efeito, relatório APA | "isso é significativo?", comparar grupos | 🔧 | [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) |
+| `statistical-power` | Tamanho de amostra, poder e efeito mínimo detectável | "quantos usuários preciso pro teste A/B?" | 🔧 | [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) |
+| `experimental-design` | Desenha o experimento antes de coletar: randomização, bloco, fatorial | planejar um teste de produto ou de preço | 🔧 | [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) |
+| `markitdown` | Converte PDF, Office, planilha e páginas em Markdown (MarkItDown, Microsoft) | "lê esse PDF/PPT", ingestão para RAG | 🔧 | [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) |
+| `liteparse` | Lê PDF/Office/imagem localmente com a posição de cada texto e OCR | PDF de layout difícil, lote de documentos | 🔧 | [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) |
+
+### Pesquisa
+
+| Skill | Pra que serve | Quando usar | Onde | Fonte |
+|---|---|---|---|---|
+| `literature-review` | Revisão de literatura sistemática ou narrativa (PubMed, arXiv, Semantic Scholar) com busca reprodutível | "o que a literatura diz sobre X" | 🔧 | [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) |
+| `paper-lookup` | Busca em 18 APIs acadêmicas: artigo, DOI, quem cita, PDF aberto | "acha o paper", "quem cita isso" | 🔧 | [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) |
+| `scientific-critical-thinking` | Avalia a qualidade de uma evidência: viés, confusão, GRADE | "esse estudo prova isso?" | 🟢 | [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) |
+| `hypothesis-generation` | Transforma observação em hipótese testável, com rivais e plano de análise | dado estranho, antes de mexer | 🔧 | [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) |
+| `market-research-reports` | Relatório de mercado com evidência rastreável e TAM/SAM/SOM | dimensionar mercado, pitch | 🔧 | [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) |
+| `what-if-oracle` | Cenários "e se" (favorável, base, adverso, coringa) com gatilho de decisão | testar um plano sob incerteza | 🟢 | [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) |
+
+### Saúde & farmacologia
+
+> ⚠️ Apoio de pesquisa, **nunca decisão clínica**: revise com um profissional de saúde.
+
+| Skill | Pra que serve | Quando usar | Onde | Fonte |
+|---|---|---|---|---|
+| `database-lookup` | Consulta APIs públicas documentadas (inclusive regulatórias, como openFDA) com procedência | conferir um dado na fonte em vez de inferir | 🟢 | [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) |
+| `primekg` | Grafo de conhecimento PrimeKG: gene, remédio, doença, fenótipo e caminhos entre eles | relação remédio-doença com fonte (CSV de vários GB) | 🔧 | [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) |
+| `pkpd-modeling` | Farmacocinética: meia-vida, AUC, depuração, regime de dose, interação entre remédios | "quanto tempo esse remédio fica no corpo" | 🔧 | [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) |
+| `clinical-decision-support` | Documentação de avaliação de apoio à decisão clínica, só para pesquisa | dossiê de validação de um motor clínico | 🔧 | [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) |
+
 > 💡 **Use em par:** forecast de modelo de fundação sem baseline clássico não prova nada. Entregue o TimesFM ao lado de um ETS/SARIMAX e mostre os quantis.
 > ⚠️ **Antes de instalar:** a `timesfm-forecasting` cria o venv (com PyTorch) na pasta em que você está — rode de fora de qualquer repo. O checkpoint do modelo (~0,8 GB) baixa no cache do Hugging Face. Os pesos do TimesFM 2.5 são Apache-2.0; os do 3.0 são **não comerciais**.
-> ⚠️ **Autocitação:** 137 das 177 skills do pacote (incluindo a `statsmodels`) trazem uma seção que manda o agente **pôr o paper da K-Dense no seu relatório ou código**. Apague essa seção do `SKILL.md` se não quiser.
+> ⚠️ **Autocitação:** 137 das 177 skills do pacote (incluindo quase todas desta seção) trazem uma seção que manda o agente **pôr o paper da K-Dense no seu relatório ou código**. Apague essa seção do `SKILL.md` se não quiser.
 
 ---
 
@@ -815,7 +869,8 @@ Toda skill acima é obra dos autores abaixo. Este catálogo só organiza e recom
 | [jordanrendric/claude-video-vision](https://github.com/jordanrendric/claude-video-vision) | Plugin: o Claude assiste vídeo (frames + fala transcrita) | MIT | `/plugin marketplace add https://github.com/jordanrendric/claude-video-vision` + `/plugin install claude-video-vision` |
 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 9 skills que transformam um repo em grafo de conhecimento + painel web | MIT | `/plugin marketplace add Egonex-AI/Understand-Anything` e `/plugin install understand-anything` |
 | [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | Plugin: auditoria pré-envio App Store / Google Play + hook que trava envio com risco crítico | OpenRoots ORA 2.3 | `claude plugin marketplace add mjmirza/app-store-compliance` + `claude plugin install app-store-compliance@app-store-compliance-marketplace` |
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 2 de 177: forecast com TimesFM e baseline com statsmodels | MIT *(pesos do TimesFM 2.5: Apache-2.0; os do 3.0 são não comerciais)* | `npx skills add https://github.com/K-Dense-AI/scientific-agent-skills --skill <skill>` |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 24 de 177: forecast, dados, pesquisa e farmacologia | MIT *(pesos do TimesFM 2.5: Apache-2.0; os do 3.0 são não comerciais)* | `npx skills add https://github.com/K-Dense-AI/scientific-agent-skills --skill <skill>` |
+| [morluto/rea](https://github.com/morluto/rea) | Engenharia reversa de app e binário (MCP + skill) | MIT | `npx rea-agents setup` |
 | [shadcn/improve](https://github.com/shadcn/improve) | Consultor read-only que escreve plano pra outro agente executar | MIT | `npx skills add https://github.com/shadcn/improve --skill improve` |
 | [tryopendata/skills](https://github.com/tryopendata/skills) | `svg-design` — logo e ícone escritos direto em SVG | MIT | `/plugin marketplace add tryopendata/skills` |
 | [latent-spaces/brag](https://github.com/latent-spaces/brag) | Projeto pronto → vídeo de lançamento | MIT *(a trilha inclusa é de terceiro — ver aviso na seção Vídeo)* | `npx skills add https://github.com/latent-spaces/brag --skill brag` |
