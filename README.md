@@ -352,6 +352,16 @@ npx skills add https://github.com/raphaelsalaja/skill --skill 12-principles-of-a
 | `prospecting` | Monta lista de prospects (B2B / local) | montar lista de leads |
 | `sales-enablement` | Pitch decks, one-pager, tratamento de objeções | criar material de vendas |
 
+🧩 **Plugin, não skill: [social-media-skills](https://github.com/social-media-skills/skills)** (Frank Heijdenrijk, MIT). **106 skills** de social media: estratégia, escrita por formato (carrossel, thread, roteiro de Reel e TikTok, legenda), vídeo e imagem com ferramentas de IA (Kling, Veo 3, Runway, HeyGen, Suno, CapCut, Canva), crescimento por plataforma (Instagram, TikTok, LinkedIn, Pinterest, Threads, X, YouTube, Facebook), publicação e análise. Instrução pura. 🟢
+
+**Quando usar:** playbook de uma plataforma específica, prompt para uma ferramenta de IA de vídeo, imagem ou música, calendário e lote de conteúdo. Para estratégia e copy de growth, o pacote do Corey Haines acima continua sendo o ponto de partida.
+
+**Instalar:**
+```
+/plugin marketplace add social-media-skills/skills
+/plugin install social-media-skills@social-media-skills
+```
+
 ---
 
 <a id="grp-produto"></a>
@@ -871,6 +881,7 @@ Toda skill acima é obra dos autores abaixo. Este catálogo só organiza e recom
 | [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | Plugin: auditoria pré-envio App Store / Google Play + hook que trava envio com risco crítico | OpenRoots ORA 2.3 | `claude plugin marketplace add mjmirza/app-store-compliance` + `claude plugin install app-store-compliance@app-store-compliance-marketplace` |
 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 24 de 177: forecast, dados, pesquisa e farmacologia | MIT *(pesos do TimesFM 2.5: Apache-2.0; os do 3.0 são não comerciais)* | `npx skills add https://github.com/K-Dense-AI/scientific-agent-skills --skill <skill>` |
 | [morluto/rea](https://github.com/morluto/rea) | Engenharia reversa de app e binário (MCP + skill) | MIT | `npx rea-agents setup` |
+| [social-media-skills/skills](https://github.com/social-media-skills/skills) | 106 skills de social media (plugin) | MIT | `/plugin marketplace add social-media-skills/skills` |
 | [shadcn/improve](https://github.com/shadcn/improve) | Consultor read-only que escreve plano pra outro agente executar | MIT | `npx skills add https://github.com/shadcn/improve --skill improve` |
 | [tryopendata/skills](https://github.com/tryopendata/skills) | `svg-design` — logo e ícone escritos direto em SVG | MIT | `/plugin marketplace add tryopendata/skills` |
 | [latent-spaces/brag](https://github.com/latent-spaces/brag) | Projeto pronto → vídeo de lançamento | MIT *(a trilha inclusa é de terceiro — ver aviso na seção Vídeo)* | `npx skills add https://github.com/latent-spaces/brag --skill brag` |
