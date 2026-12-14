@@ -19,7 +19,7 @@
 | 🎞️ [Motion & animação](#grp-motion) | 13 | fazer a interface se mexer com critério (web e React Native) |
 | 🎨 [Taste & direções de estilo](#grp-taste) | 6 | injetar uma estética **antes** de construir, não auditar depois |
 | 📐 [Diagramas & explicadores](#grp-diagramas) | 2 | diagrama editorial pronto pra apresentar e ilustração técnica isométrica |
-| 📣 [Marketing](#grp-marketing) | 27 | growth, copy, SEO, ads, lançamento, vendas |
+| 📣 [Marketing](#grp-marketing) | 28 | growth, copy, SEO, ads, lançamento, vendas |
 | 📋 [Produto & PM](#grp-produto) | 23 | PRD, discovery, estratégia, métricas, priorização |
 | 🧠 [Produtividade de founder](#grp-produtividade) | 7 | foco, weekly review, roast de ideia, gate de reunião |
 | 🦴 [Economia de tokens](#grp-tokens) | 7 | cortar custo de output e fazer o contexto durar mais |
@@ -88,6 +88,7 @@ Mas **rodar em todo lugar ≠ funcionar em todo lugar** — depende do que a ski
 |---|:---:|:---:|:---:|
 | **Processo** (superpowers) | ✅ | ✅ | ✅ |
 | **Marketing** (27) · **Produto & PM** (23) | ✅ | ✅ | ✅ |
+| **SEO internacional** (content-translation) | ✅ | Não verificado | Não verificado |
 | **Dev — conhecimento** (react-expert, typescript-pro, supabase, secure-code-guardian, capacitor…) | ✅ | ✅ | ✅ |
 | **Design — geração** (frontend-design, canvas-design, ui-ux-pro-max) | ✅ | ✅ | ✅ |
 | **Prompt** (prompt-master, prompt-engineer) · **GSAP** | ✅ | ✅ | ✅ |
@@ -361,6 +362,14 @@ npx skills add https://github.com/raphaelsalaja/skill --skill 12-principles-of-a
 /plugin marketplace add social-media-skills/skills
 /plugin install social-media-skills@social-media-skills
 ```
+
+### 🌍 SEO internacional
+
+| Skill | Pra que serve | Quando usar | Onde | Fonte |
+|---|---|---|---|---|
+| `content-translation` | Adapta textos do site ao idioma e ao mercado de destino e propõe tags hreflang | preparar páginas para um site multilíngue | 🔧 Claude Code | [Akii](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/aed4de4e3beb80b812c82f628e5a40c36477f15c/skills/content-translation) |
+
+A skill é gratuita e usa a licença MIT. O Claude Code tem termos e custos próprios. A integração com Ahrefs é opcional.
 
 ---
 
@@ -867,6 +876,7 @@ Toda skill acima é obra dos autores abaixo. Este catálogo só organiza e recom
 |---|---|---|---|
 | [obra/superpowers](https://github.com/obra/superpowers) | Processo (brainstorming, TDD, debugging, planos) | ver repo | `/plugin marketplace add` |
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 27 skills de marketing | MIT | `npx skills add coreyhaines31/marketingskills@<skill>` |
+| [Akii](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | Skill de localização de sites para SEO internacional | MIT | `npx skills add akii-technologies-ltd/akii-seo-ai-search-optimizer@aed4de4e3beb80b812c82f628e5a40c36477f15c --skill content-translation -a claude-code` |
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | 10 skills de motion & design engineering (autor do Sonner/Vaul) | MIT | `npx skills add emilkowalski/skills --skill <skill>` |
 | [Leonxlnx/taste-skill-classics](https://github.com/Leonxlnx/taste-skill-classics) | 6 skills de direção estética anti-slop (a versão com dials + 5 direções fechadas) | MIT | `npx skills add https://github.com/Leonxlnx/taste-skill-classics --skill <skill>` |
 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 8 garimpadas de um harness de 300+ skills (auditoria, higiene de setup, Vite, demo em vídeo, doc viva, versão de MCP) | MIT | `npx skills add https://github.com/affaan-m/ECC --skill <skill>` |
