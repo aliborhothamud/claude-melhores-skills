@@ -1,6 +1,6 @@
 # 🧩 claude-melhores-skills
 
-**Curadoria em português das melhores _skills_ pro [Claude](https://claude.com)** — **~418 skills curadas em 27 frentes de trabalho**: o que instalar, pra que serve e quando usar. Funciona no Claude (app e web) e no Claude Code (veja a [matriz de compatibilidade](#-onde-cada-skill-funciona)). Anos de "qual skill presta?" resolvidos numa lista só.
+**Curadoria em português das melhores _skills_ pro [Claude](https://claude.com)** — **~426 skills curadas em 27 frentes de trabalho**: o que instalar, pra que serve e quando usar. Funciona no Claude (app e web) e no Claude Code (veja a [matriz de compatibilidade](#-onde-cada-skill-funciona)). Anos de "qual skill presta?" resolvidos numa lista só.
 
 > [!IMPORTANT]
 > Este repo é um **catálogo**, não um re-host. Cada skill aponta pro **repositório original do autor** — o crédito, o código e a licença são de quem criou. Você instala **direto da fonte**. Aqui mora só a curadoria (o que vale a pena e por quê).
@@ -24,7 +24,7 @@
 | 🧠 [Produtividade de founder](#grp-produtividade) | 7 | foco, weekly review, roast de ideia, gate de reunião |
 | 🦴 [Economia de tokens](#grp-tokens) | 7 | cortar custo de output e fazer o contexto durar mais |
 | ✂️ [Código enxuto](#grp-enxuto) | 2 | o agente escrever o mínimo que resolve e dizer o que pulou |
-| 🎬 [Vídeo](#grp-video) | 18 | Reels/ads programáticos — em React (Remotion) ou em HTML (HyperFrames) — e engenharia reversa de vídeo pronto |
+| 🎬 [Vídeo](#grp-video) | 26 | Reels/ads programáticos — em React (Remotion) ou em HTML (HyperFrames) —, filme 3D e corte de gravação, e engenharia reversa de vídeo pronto |
 | 🖼️ [Carrossel renderizado](#grp-carrossel) | 4 | carrossel de Instagram pronto em PNG, com template da sua marca |
 | 🔌 [Integrações & mídia IA](#grp-integracoes) | 7 | fal, stripe, sentry, GSAP, agendar posts |
 | 🗂️ [Notion](#grp-notion) | 4 | trabalhar bem dentro do workspace |
@@ -94,7 +94,7 @@ Mas **rodar em todo lugar ≠ funcionar em todo lugar** — depende do que a ski
 | **Design — geração** (frontend-design, canvas-design, ui-ux-pro-max) | ✅ | ✅ |
 | **Prompt** (prompt-master, prompt-engineer) · **GSAP** | ✅ | ✅ |
 | **Design com hook/deps** (impeccable, huashu-design, logo-generator) | ✅ | ❌ |
-| **Vídeo** (Remotion 8 · HyperFrames 7) | ✅ | ❌ |
+| **Vídeo** (Remotion 8 · HyperFrames 7 · Luz, câmera, prompt 7) | ✅ | ❌ |
 | **Browser/testes** (webapp-testing) | ✅ | ❌ |
 | **Research local** (last30days) | ✅ | ❌ |
 | **Diagramas** (diagram-design, anatomy) | ✅ | ❌ |
@@ -590,6 +590,24 @@ Instalar: `pip install "rea-video[ocr] @ git+https://github.com/JuneYaooo/rea-vi
 
 ---
 
+<a id="grp-video-luz"></a>
+## 🎬 Vídeo — pack "Luz, câmera, prompt" · Matheus Gobbi
+Sete skills em português para criar e editar vídeo pelo Claude, por [Matheus Gobbi](https://matheusgobbi.com/skills). — 💳 **pack pago** · 🔧 **todas precisam de ambiente** (Node + FFmpeg → Claude Code; a `produto-3d` pede também o Blender, que é grátis)
+
+| Skill | O que faz | Quando usar | Onde |
+|---|---|---|---|
+| `reels-motion` | Vídeo curto animado, sem rosto: um objeto atravessa o filme virando a cena seguinte, com narração, trilha e som | "vídeo animado explicando X" | 🔧 |
+| `filme-epico` | Filme curto com cara de cinema feito em código: partículas de luz que formam texto, objeto e número | "faz um trailer", "abertura épica" | 🔧 |
+| `som-de-cinema` | Acha cortes e movimentos de um vídeo pronto e põe efeitos e trilha no tempo certo | "põe som nesse vídeo" | 🔧 |
+| `produto-3d` | Modela o produto por medida no Blender e filma como comercial: vista explodida, raio X, giro | "vídeo 3D desse produto" | 🔧 |
+| `corte-automatico` | Tira silêncio, erro e tomada repetida de gravação falada, com legenda e zoom | "tira os silêncios" | 🔧 |
+| `clonar-estilo` | Mede a edição de um vídeo de referência e monta o seu no mesmo ritmo | "edita igual a esse vídeo" | 🔧 |
+| `remix` | Transforma música, fala ou áudio solto em remix no estilo pedido | "versão funk desse áudio" | 🔧 |
+
+Instalar: comprar no [site do autor](https://matheusgobbi.com/skills) e seguir o guia que vem no zip (as pastas vão para `~/.claude/skills/`). `corte-automatico`, `clonar-estilo` e `remix` baixam modelos no primeiro uso, de 1 a 6 GB cada.
+
+---
+
 ## 🔬 Engenharia reversa de software — `morluto/rea`
 <a id="grp-software-reverso"></a>
 Desmonta app nativo, Electron/JS, pacote, firmware ou página web até o binário para explicar como uma feature funciona, por [morluto](https://github.com/morluto/rea) (MIT). — 🔧 **precisa de ambiente** (Node + o MCP `rea`)
@@ -946,6 +964,7 @@ Toda skill acima é obra dos autores abaixo. Este catálogo só organiza e recom
 | [tryopendata/skills](https://github.com/tryopendata/skills) | `svg-design` — logo e ícone escritos direto em SVG | MIT | `/plugin marketplace add tryopendata/skills` |
 | [latent-spaces/brag](https://github.com/latent-spaces/brag) | Projeto pronto → vídeo de lançamento | MIT *(a trilha inclusa é de terceiro — ver aviso na seção Vídeo)* | `npx skills add https://github.com/latent-spaces/brag --skill brag` |
 | [matheusgobbi.com](https://matheusgobbi.com) | `video-de-lancamento` — vídeo de lançamento premium (Matheus Gobbi) | não declarada *(só link; não redistribuir)* | baixar o zip no site e descompactar em `~/.claude/skills/video-de-lancamento/` |
+| [matheusgobbi.com/skills](https://matheusgobbi.com/skills) | Pack "Luz, câmera, prompt" — 7 skills de vídeo (Matheus Gobbi) | 💳 paga, uso próprio *(só link; não redistribuir)* | comprar no site e seguir o guia do zip |
 | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | Deck HTML animado; converte PPT/PPTX | MIT | `npx skills add https://github.com/zarazhangrui/frontend-slides --skill frontend-slides` |
 | [raphaelsalaja/skill](https://github.com/raphaelsalaja/skill) | 3 auditoras de motion (12 princípios, AnimatePresence, pseudo-elementos) | ⚠️ sem licença declarada | `npx skills add https://github.com/raphaelsalaja/skill --skill <skill>` |
 | [0xdesign/design-plugin](https://github.com/0xdesign/design-plugin) | `design-lab` — 5 variações de UI + plano | ⚠️ sem licença declarada | `npx skills add https://github.com/0xdesign/design-plugin --skill design-lab` |
