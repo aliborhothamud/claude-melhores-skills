@@ -1,6 +1,6 @@
 # 🧩 claude-melhores-skills
 
-**Curadoria em português das melhores _skills_ pro [Claude](https://claude.com)** — **~274 skills curadas em 23 frentes de trabalho**: o que instalar, pra que serve e quando usar. Funciona no Claude Code, no Claude.ai (web/apps) e no Cowork (veja a [matriz de compatibilidade](#-onde-cada-skill-funciona)). Anos de "qual skill presta?" resolvidos numa lista só.
+**Curadoria em português das melhores _skills_ pro [Claude](https://claude.com)** — **~418 skills curadas em 27 frentes de trabalho**: o que instalar, pra que serve e quando usar. Funciona no Claude (app e web) e no Claude Code (veja a [matriz de compatibilidade](#-onde-cada-skill-funciona)). Anos de "qual skill presta?" resolvidos numa lista só.
 
 > [!IMPORTANT]
 > Este repo é um **catálogo**, não um re-host. Cada skill aponta pro **repositório original do autor** — o crédito, o código e a licença são de quem criou. Você instala **direto da fonte**. Aqui mora só a curadoria (o que vale a pena e por quê).
@@ -34,10 +34,12 @@
 | 🧭 [Entender codebase](#grp-entender) | 9 | transformar um repo num grafo navegável e tirar dúvida sobre ele |
 | 📈 [Dados, pesquisa & saúde](#grp-dados) | 24 | forecast, análise e gráfico em Python, pesquisa acadêmica e farmacologia |
 | 🔬 [Engenharia reversa de software](#grp-software-reverso) | 1 | entender como um app ou binário faz o que faz |
+| 💰 [Ofertas (método Hormozi)](#grp-ofertas) | 18 | montar oferta, preço, pitch e landing page |
+| 🦾 [Squads de agentes](#grp-squads) | 15 | conversar com um time de especialistas: copy, tráfego, marca, estratégia |
 | 🔎 [Research & meta](#grp-research) | 5 | pesquisa, prompt, fábrica de skills |
 | ✨ [Autorais](#grp-autorais) | 3 | ⭐ escritas por mim, publicadas aqui |
 
-> **Onde funciona:** 🟢 = qualquer Claude (Code · Web · Cowork) · 🔧 = precisa de ambiente (Code/Cowork). Detalhe na [matriz de compatibilidade](#-onde-cada-skill-funciona).
+> **Onde funciona:** 🟢 = qualquer Claude (app, web e Claude Code) · 🔧 = precisa de ambiente (Claude Code). Detalhe na [matriz de compatibilidade](#-onde-cada-skill-funciona).
 
 ---
 
@@ -80,34 +82,34 @@ Cada seção abaixo linka a fonte. Comandos exatos das que têm slug próprio es
 
 ## 🌐 Onde cada skill funciona
 
-O **mesmo arquivo** de skill roda em **Claude Code**, **Claude.ai (web/apps)** e **Cowork** — em qualquer um deles você liga *Code Execution + Skills* e sobe a pasta (ou aponta o repo Git da skill) em *Settings → Capabilities → Skills*. No Claude Code é nativo. *(Não existe "Claude Design" como produto — os ambientes são esses três + a API.)*
+O **mesmo arquivo** de skill roda no **Claude** (app e web) e no **Claude Code**. No Claude, você liga *Code Execution + Skills* e sobe a pasta (ou aponta o repo Git da skill) em *Settings → Capabilities → Skills*. No Claude Code é nativo. *(Não existe "Claude Design" como produto — os ambientes são esses dois + a API.)*
 
 Mas **rodar em todo lugar ≠ funcionar em todo lugar** — depende do que a skill precisa:
 
-| Tipo de skill | Claude Code | Claude.ai (Web) | Cowork |
-|---|:---:|:---:|:---:|
-| **Processo** (superpowers) | ✅ | ✅ | ✅ |
-| **Marketing** (27) · **Produto & PM** (23) | ✅ | ✅ | ✅ |
-| **Dev — conhecimento** (react-expert, typescript-pro, supabase, secure-code-guardian, capacitor…) | ✅ | ✅ | ✅ |
-| **Design — geração** (frontend-design, canvas-design, ui-ux-pro-max) | ✅ | ✅ | ✅ |
-| **Prompt** (prompt-master, prompt-engineer) · **GSAP** | ✅ | ✅ | ✅ |
-| **Design com hook/deps** (impeccable, huashu-design, logo-generator) | ✅ | ❌ | ⚠️ |
-| **Vídeo** (Remotion 8 · HyperFrames 7) | ✅ | ❌ | ⚠️ |
-| **Browser/testes** (webapp-testing) | ✅ | ❌ | ⚠️ |
-| **Research local** (last30days) | ✅ | ❌ | ⚠️ |
-| **Diagramas** (diagram-design, anatomy) | ✅ | ❌ | ⚠️ |
-| **Entender codebase** (understand-*) | ✅ | ❌ | ⚠️ |
-| **Forecast com modelo local** (timesfm-forecasting) | ✅ | ❌ | ⚠️ |
-| **Estatística em Python** (statsmodels) | ✅ | ⚠️ | ✅ |
-| **Painel sintético com LLM** (llm-purchase-intent: chama o CLI `claude` + embedding local) | ✅ | ❌ | ⚠️ |
-| **Economia de token — instrução pura** (caveman, help, commit, review) | ✅ | ✅ | ✅ |
-| **Código enxuto** (ponytail) | ✅ | ✅ | ✅ |
-| **Economia de token — com hook/script/subagente** (compress, cavecrew, stats, TokenEconomizer) | ✅ | ❌ | ⚠️ |
-| **MCP-backed** (skill-builder, sentry-fix, Notion, Canva) | ✅¹ | ⚠️¹ | ✅¹ |
+| Tipo de skill | Claude Code | Claude.ai (Web) |
+|---|:---:|:---:|
+| **Processo** (superpowers) | ✅ | ✅ |
+| **Marketing** (27) · **Produto & PM** (23) | ✅ | ✅ |
+| **Dev — conhecimento** (react-expert, typescript-pro, supabase, secure-code-guardian, capacitor…) | ✅ | ✅ |
+| **Design — geração** (frontend-design, canvas-design, ui-ux-pro-max) | ✅ | ✅ |
+| **Prompt** (prompt-master, prompt-engineer) · **GSAP** | ✅ | ✅ |
+| **Design com hook/deps** (impeccable, huashu-design, logo-generator) | ✅ | ❌ |
+| **Vídeo** (Remotion 8 · HyperFrames 7) | ✅ | ❌ |
+| **Browser/testes** (webapp-testing) | ✅ | ❌ |
+| **Research local** (last30days) | ✅ | ❌ |
+| **Diagramas** (diagram-design, anatomy) | ✅ | ❌ |
+| **Entender codebase** (understand-*) | ✅ | ❌ |
+| **Forecast com modelo local** (timesfm-forecasting) | ✅ | ❌ |
+| **Estatística em Python** (statsmodels) | ✅ | ⚠️ |
+| **Painel sintético com LLM** (llm-purchase-intent: chama o CLI `claude` + embedding local) | ✅ | ❌ |
+| **Economia de token — instrução pura** (caveman, help, commit, review) | ✅ | ✅ |
+| **Código enxuto** (ponytail) | ✅ | ✅ |
+| **Economia de token — com hook/script/subagente** (compress, cavecrew, stats, TokenEconomizer) | ✅ | ❌ |
+| **MCP-backed** (skill-builder, sentry-fix, Notion, Canva) | ✅¹ | ⚠️¹ |
 
 ✅ funciona · ❌ não roda · ⚠️ parcial/depende do ambiente · ¹ precisa do MCP/conector ligado
 
-Nas tabelas de cada seção, a coluna **"Onde"** resume isso por skill: 🟢 = qualquer Claude · 🔧 = precisa de ambiente (Code/Cowork).
+Nas tabelas de cada seção, a coluna **"Onde"** resume isso por skill: 🟢 = qualquer Claude · 🔧 = precisa de ambiente (Claude Code).
 
 ---
 
@@ -498,7 +500,7 @@ A gêmea de código da `caveman`: a caveman enxuga a **prosa**, a ponytail enxug
 
 <a id="grp-video"></a>
 ## 🎬 Vídeo — pacote `remotion-dev/skills`
-Vídeo programático em React (8 skills, por [Remotion](https://github.com/remotion-dev/skills)). Reels, ads, vídeos data-driven. — 🔧 **todas precisam de ambiente** (Node/render → Code / Cowork)
+Vídeo programático em React (8 skills, por [Remotion](https://github.com/remotion-dev/skills)). Reels, ads, vídeos data-driven. — 🔧 **todas precisam de ambiente** (Node/render → Claude Code)
 
 | Skill | O que faz | Quando usar |
 |---|---|---|
@@ -517,7 +519,7 @@ Vídeo programático em React (8 skills, por [Remotion](https://github.com/remot
 
 <a id="grp-hyperframes"></a>
 ## 🎬 Vídeo — pacote `heygen-com/hyperframes`
-Vídeo programático em **HTML** (as 7 skills publicadas, por [HeyGen](https://github.com/heygen-com/hyperframes) · conferido na v0.8.217, 29/10/2026). Mesma mecânica do Remotion acima — Chrome headless + FFmpeg — mas a autoria é HTML puro **sem build step**, e a licença é **Apache-2.0, sem taxa por render**. — 🔧 **todas precisam de ambiente** (Node ≥22 + FFmpeg → Code / Cowork)
+Vídeo programático em **HTML** (as 7 skills publicadas, por [HeyGen](https://github.com/heygen-com/hyperframes) · conferido na v0.8.217, 29/10/2026). Mesma mecânica do Remotion acima — Chrome headless + FFmpeg — mas a autoria é HTML puro **sem build step**, e a licença é **Apache-2.0, sem taxa por render**. — 🔧 **todas precisam de ambiente** (Node ≥22 + FFmpeg → Claude Code)
 
 **Core (4)** — o que a instalação padrão traz
 
@@ -652,7 +654,7 @@ Skills oficiais do Notion Cookbook ([makenotion](https://github.com/makenotion/c
 
 <a id="grp-legal"></a>
 ## ⚖️ Legal & Compliance — `anthropics/claude-for-legal`
-Suíte **oficial da Anthropic** (8.9k⭐): **151 skills em 12 plugins** pra fluxos jurídicos e de compliance. Instala como **plugin** (funciona no Claude Code **e** no Cowork, mesma fonte). 🔧 é plugin — não é `npx skills add`.
+Suíte **oficial da Anthropic** (8.9k⭐): **151 skills em 12 plugins** pra fluxos jurídicos e de compliance. Instala como **plugin** no Claude Code. 🔧 é plugin — não é `npx skills add`.
 
 | Plugin | O que faz | Quando usar |
 |---|---|---|
@@ -669,11 +671,11 @@ Suíte **oficial da Anthropic** (8.9k⭐): **151 skills em 12 plugins** pra flux
 | `legal-clinic` | Monta a clínica jurídica, onboarding de alunos, intake estruturado, rastreia prazos, handoff de casos (dentro da ABA Formal Op. 512) | operar clínica jurídica acadêmica |
 | `legal-builder-hub` | Descobre, avalia e instala skills legais da comunidade — com gate de revisão de segurança antes de qualquer coisa entrar no ambiente | avaliar e instalar skills legais |
 
-**Instalar** (Claude Code ou Cowork):
+**Instalar** (no Claude Code):
 ```
 /plugin marketplace add anthropics/claude-for-legal
 ```
-Depois `/plugin` → Browse plugins → instale os que quiser. Mesmo plugin roda nos dois ambientes (instale em cada um separadamente).
+Depois `/plugin` → Browse plugins → instale os que quiser.
 
 > ⚠️ Não representa posições jurídicas da Anthropic — é ferramenta de apoio ao advogado, não parecer. O profissional é responsável pelas posições tomadas.
 
@@ -819,6 +821,62 @@ Pacote de QA bem acima da média: cada skill diz o que **não** é e pra qual ma
 
 ---
 
+## 💰 Ofertas (método Hormozi) — `alexsmedile/hormozi-skills`
+<a id="grp-ofertas"></a>
+18 skills para sair da ideia e chegar numa oferta vendável com os frameworks do Alex Hormozi, por [Alessandro Smedile](https://github.com/alexsmedile/hormozi-skills) (MIT). A maioria entrega um documento pronto (oferta, preço, pitch, landing page). — 🟢 instrução pura, menos a `create-plugin`
+
+| Skill | O que faz | Quando usar | Onde |
+|---|---|---|---|
+| `idea-to-product` | Fluxo completo: ideia → oferta → pitch | tem a ideia e nenhuma oferta | 🟢 |
+| `hormozi-offer` | Monta a Grand Slam Offer do zero | começar uma oferta ou refazer a que não vende | 🟢 |
+| `audit-offer` | Acha os pontos fracos pela Value Equation | oferta não converte | 🟢 |
+| `market-research` | Micro-nichos com nota, dores e plano de validação | nicho largo demais, validar demanda | 🟢 |
+| `business-model` · `dfy-dwy-diy` | Escolhem o modelo de negócio e o formato de entrega | dúvida entre serviço e produto | 🟢 |
+| `pricing-strategy` | Preço ancorado no valor, com faixas | preço no chute | 🟢 |
+| `bonus-stack` · `value-perception` · `value-accelerator` · `effort-reduction` | Sobem o valor percebido e encurtam o caminho até o resultado | oferta boa que parece cara | 🟢 |
+| `offer-angles` · `objection-destroyer` | Ângulos de posicionamento e resposta a objeções | mensagem genérica, cliente que hesita | 🟢 |
+| `productize` | Transforma serviço em produto, com escada de ofertas | renda presa ao tempo | 🟢 |
+| `hormozi-hooks` · `hormozi-pitch` · `landing-page-copy` | Ganchos, pitch e página de vendas | hora de vender | 🟢 |
+| `create-plugin` | Estrutura um repo como plugin do Claude Code e do Codex | publicar suas skills | 🔧 |
+
+**Instalar** (no Claude Code; traz também os subagentes, com o `hormozi-orchestrator` coordenando):
+```
+/plugin marketplace add alexsmedile/hormozi-skills
+/plugin install hormozi-skills@hormozi-skills
+```
+
+> `business-model` e `pricing-strategy` têm o mesmo nome de skills do pacote de Produto & PM. Se copiar as pastas à mão, renomeie para não sobrescrever.
+
+---
+
+## 🦾 Squads de agentes — `ohmyjahh/xquads-squads`
+<a id="grp-squads"></a>
+15 squads em português, com 183 agentes-persona segundo o autor, por [Xquads](https://github.com/ohmyjahh/xquads-squads) (MIT declarado em cada skill; o repo não tem arquivo de licença). Cada squad tem um chefe que escolhe o especialista. — 🟢 instrução pura
+
+| Skill | O que faz | Quando usar | Onde |
+|---|---|---|---|
+| `xquads` | Porta de entrada: entende o pedido e chama o squad certo | não sabe qual especialista chamar | 🟢 |
+| `copy-squad` · `copy-master` | Copywriters clássicos; a segunda soma persuasão, negociação e pitch | headline, VSL, e-mail, carta de vendas | 🟢 |
+| `hormozi-squad` | Oferta, leads, preço, fechamento e retenção | conversar sobre a oferta (o pacote acima gera os documentos) | 🟢 |
+| `marketing-squad` · `traffic-masters` | Campanha integrada e tráfego pago | lançar campanha, auditar anúncios | 🟢 |
+| `brand-squad` · `storytelling` · `movement` | Marca, narrativa e comunidade | naming, pitch, manifesto | 🟢 |
+| `data-squad` · `design-squad` | Métricas e growth; design system e DesignOps | churn, retenção, biblioteca de componentes | 🟢 |
+| `c-level-squad` · `advisory-board` | Executivos e conselheiros virtuais | go-to-market, decisão difícil | 🟢 |
+| `claude-code-mastery` | Hooks, MCP, subagentes e contexto | configurar o Claude Code | 🟢 |
+| `cybersecurity` | Segurança ofensiva e defensiva | só com autorização: pentest contratado, CTF, defesa própria | 🟢 |
+
+**Instalar:**
+```bash
+git clone https://github.com/ohmyjahh/xquads-squads.git
+cd xquads-squads
+bash install.sh --list                # ver os squads
+bash install.sh xquads copy-squad     # só os que interessam
+```
+
+> As personas simulam o estilo de pessoas reais: servem de método, não são a opinião delas.
+
+---
+
 <a id="grp-research"></a>
 ## 🔎 Research & ✨ meta
 
@@ -880,6 +938,8 @@ Toda skill acima é obra dos autores abaixo. Este catálogo só organiza e recom
 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 9 skills que transformam um repo em grafo de conhecimento + painel web | MIT | `/plugin marketplace add Egonex-AI/Understand-Anything` e `/plugin install understand-anything` |
 | [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | Plugin: auditoria pré-envio App Store / Google Play + hook que trava envio com risco crítico | OpenRoots ORA 2.3 | `claude plugin marketplace add mjmirza/app-store-compliance` + `claude plugin install app-store-compliance@app-store-compliance-marketplace` |
 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 24 de 177: forecast, dados, pesquisa e farmacologia | MIT *(pesos do TimesFM 2.5: Apache-2.0; os do 3.0 são não comerciais)* | `npx skills add https://github.com/K-Dense-AI/scientific-agent-skills --skill <skill>` |
+| [alexsmedile/hormozi-skills](https://github.com/alexsmedile/hormozi-skills) | 18 skills de oferta, preço e pitch | MIT | `/plugin marketplace add alexsmedile/hormozi-skills` |
+| [ohmyjahh/xquads-squads](https://github.com/ohmyjahh/xquads-squads) | 15 squads de agentes-persona | MIT (declarado nas skills) | `bash install.sh` |
 | [morluto/rea](https://github.com/morluto/rea) | Engenharia reversa de app e binário (MCP + skill) | MIT | `npx rea-agents setup` |
 | [social-media-skills/skills](https://github.com/social-media-skills/skills) | 106 skills de social media (plugin) | MIT | `/plugin marketplace add social-media-skills/skills` |
 | [shadcn/improve](https://github.com/shadcn/improve) | Consultor read-only que escreve plano pra outro agente executar | MIT | `npx skills add https://github.com/shadcn/improve --skill improve` |
