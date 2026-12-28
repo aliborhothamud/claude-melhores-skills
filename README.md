@@ -1,6 +1,6 @@
 # 🧩 claude-melhores-skills
 
-**Curadoria em português das melhores _skills_ pro [Claude](https://claude.com)** — **~426 skills curadas em 27 frentes de trabalho**: o que instalar, pra que serve e quando usar. Funciona no Claude (app e web) e no Claude Code (veja a [matriz de compatibilidade](#-onde-cada-skill-funciona)). Anos de "qual skill presta?" resolvidos numa lista só.
+**Curadoria em português das melhores _skills_ pro [Claude](https://claude.com)** — **~537 skills curadas em 30 frentes de trabalho**: o que instalar, pra que serve e quando usar. Funciona no Claude (app e web) e no Claude Code (veja a [matriz de compatibilidade](#-onde-cada-skill-funciona)). Anos de "qual skill presta?" resolvidos numa lista só.
 
 > [!IMPORTANT]
 > Este repo é um **catálogo**, não um re-host. Cada skill aponta pro **repositório original do autor** — o crédito, o código e a licença são de quem criou. Você instala **direto da fonte**. Aqui mora só a curadoria (o que vale a pena e por quê).
@@ -13,30 +13,33 @@
 |---|--:|---|
 | 🧠 [Processo & disciplina](#grp-processo) | 6 | deixar o Claude Code mais confiável (TDD, debugging, planos) |
 | 💻 [Desenvolvimento](#grp-dev) | 13 | dev React/TS/Supabase/Capacitor + segurança + performance |
-| ⚙️ [Fluxo de engenharia](#grp-fluxo) | 5 | workflows de dev disciplinados (spec, protótipo, debug) |
-| 🎨 [Design & UI](#grp-design) | 11 | interface, protótipo, auditoria visual e de acessibilidade |
+| ⚙️ [Fluxo de engenharia](#grp-fluxo) | 6 | workflows de dev disciplinados (spec, protótipo, debug) |
+| 🎨 [Design & UI](#grp-design) | 12 | interface, protótipo, auditoria visual e de acessibilidade |
 | 🎨 [Canva](#grp-canva) | 7 | editar, revisar, redimensionar e checar marca de designs no Canva |
-| 🎞️ [Motion & animação](#grp-motion) | 13 | fazer a interface se mexer com critério (web e React Native) |
+| 🎞️ [Motion & animação](#grp-motion) | 14 | fazer a interface se mexer com critério (web e React Native) |
 | 🎨 [Taste & direções de estilo](#grp-taste) | 6 | injetar uma estética **antes** de construir, não auditar depois |
 | 📐 [Diagramas & explicadores](#grp-diagramas) | 2 | diagrama editorial pronto pra apresentar e ilustração técnica isométrica |
-| 📣 [Marketing](#grp-marketing) | 27 | growth, copy, SEO, ads, lançamento, vendas |
-| 📋 [Produto & PM](#grp-produto) | 23 | PRD, discovery, estratégia, métricas, priorização |
+| 📣 [Marketing](#grp-marketing) | 48 | growth, copy, SEO, ads, lançamento, vendas |
+| 📱 [Redes sociais](#grp-redes) | 14 | planejar, escrever e medir post por rede |
+| 📋 [Produto & PM](#grp-produto) | 65 | PRD, discovery, estratégia, métricas, priorização |
 | 🧠 [Produtividade de founder](#grp-produtividade) | 7 | foco, weekly review, roast de ideia, gate de reunião |
 | 🦴 [Economia de tokens](#grp-tokens) | 7 | cortar custo de output e fazer o contexto durar mais |
 | ✂️ [Código enxuto](#grp-enxuto) | 2 | o agente escrever o mínimo que resolve e dizer o que pulou |
-| 🎬 [Vídeo](#grp-video) | 26 | Reels/ads programáticos — em React (Remotion) ou em HTML (HyperFrames) —, filme 3D e corte de gravação, e engenharia reversa de vídeo pronto |
+| 🎬 [Vídeo](#grp-video) | 39 | Reels/ads programáticos — em React (Remotion) ou em HTML (HyperFrames) —, filme 3D, efeitos e corte de gravação, e engenharia reversa de vídeo pronto |
 | 🖼️ [Carrossel renderizado](#grp-carrossel) | 4 | carrossel de Instagram pronto em PNG, com template da sua marca |
 | 🔌 [Integrações & mídia IA](#grp-integracoes) | 7 | fal, stripe, sentry, GSAP, agendar posts |
+| 📄 [Documentos & notas](#grp-documentos) | 7 | Word, apresentação formal e Obsidian |
 | 🗂️ [Notion](#grp-notion) | 4 | trabalhar bem dentro do workspace |
 | ⚖️ [Legal & Compliance](#grp-legal) | 151 | fluxos jurídicos (suíte oficial da Anthropic) |
 | 🔍 [Auditoria & higiene](#grp-auditoria) | 9 | achar o bug antes do usuário — e manter o próprio setup enxuto |
+| 🛡️ [Segurança na prática](#grp-seguranca) | 8 | achar vazamento, pacote malicioso e permissão furada no que é seu |
 | 🧪 [QA & testes](#grp-qa) | 21 | E2E, API, mobile, a11y, flaky, triagem de falha e teste do próprio agente de IA |
 | 🧭 [Entender codebase](#grp-entender) | 9 | transformar um repo num grafo navegável e tirar dúvida sobre ele |
 | 📈 [Dados, pesquisa & saúde](#grp-dados) | 24 | forecast, análise e gráfico em Python, pesquisa acadêmica e farmacologia |
 | 🔬 [Engenharia reversa de software](#grp-software-reverso) | 1 | entender como um app ou binário faz o que faz |
 | 💰 [Ofertas (método Hormozi)](#grp-ofertas) | 18 | montar oferta, preço, pitch e landing page |
 | 🦾 [Squads de agentes](#grp-squads) | 15 | conversar com um time de especialistas: copy, tráfego, marca, estratégia |
-| 🔎 [Research & meta](#grp-research) | 5 | pesquisa, prompt, fábrica de skills |
+| 🔎 [Research & meta](#grp-research) | 8 | pesquisa, prompt, fábrica de skills |
 | ✨ [Autorais](#grp-autorais) | 3 | ⭐ escritas por mim, publicadas aqui |
 
 > **Onde funciona:** 🟢 = qualquer Claude (app, web e Claude Code) · 🔧 = precisa de ambiente (Claude Code). Detalhe na [matriz de compatibilidade](#-onde-cada-skill-funciona).
@@ -89,12 +92,12 @@ Mas **rodar em todo lugar ≠ funcionar em todo lugar** — depende do que a ski
 | Tipo de skill | Claude Code | Claude.ai (Web) |
 |---|:---:|:---:|
 | **Processo** (superpowers) | ✅ | ✅ |
-| **Marketing** (27) · **Produto & PM** (23) | ✅ | ✅ |
+| **Marketing** (48) · **Produto & PM** (65) · **Redes sociais** (14) | ✅ | ✅ |
 | **Dev — conhecimento** (react-expert, typescript-pro, supabase, secure-code-guardian, capacitor…) | ✅ | ✅ |
 | **Design — geração** (frontend-design, canvas-design, ui-ux-pro-max) | ✅ | ✅ |
 | **Prompt** (prompt-master, prompt-engineer) · **GSAP** | ✅ | ✅ |
 | **Design com hook/deps** (impeccable, huashu-design, logo-generator) | ✅ | ❌ |
-| **Vídeo** (Remotion 8 · HyperFrames 7 · Luz, câmera, prompt 7) | ✅ | ❌ |
+| **Vídeo** (Remotion 14 · HyperFrames 7 · Luz, câmera, prompt 7 · efeitos e filmes 7) | ✅ | ❌ |
 | **Browser/testes** (webapp-testing) | ✅ | ❌ |
 | **Research local** (last30days) | ✅ | ❌ |
 | **Diagramas** (diagram-design, anatomy) | ✅ | ❌ |
@@ -187,10 +190,11 @@ Workflows de dev disciplinados, por [Matt Pocock](https://github.com/mattpocock/
 | `prototype` | Protótipo descartável: app de terminal (lógica/estado) ou variações de UI numa rota | validar design antes de construir | 🔧 | [mattpocock/skills](https://github.com/mattpocock/skills) |
 | `diagnosing-bugs` | Loop reproduzir→minimizar→hipotetizar→instrumentar→corrigir→regressão | bug difícil, regressão de performance | 🔧 | [mattpocock/skills](https://github.com/mattpocock/skills) |
 | `research` | Pesquisa em fontes primárias → Markdown citado no repo (agente em background) | verificar fatos de docs/API | 🔧 | [mattpocock/skills](https://github.com/mattpocock/skills) |
+| `grilling` | Entrevista você sem dó até o plano ficar de pé | antes de construir algo grande | 🟢 | [mattpocock/skills](https://github.com/mattpocock/skills) |
 | `teach` | Ensino multi-sessão com workspace de aprendizado com estado | aprender um conceito com acompanhamento | 🔧 | [mattpocock/skills](https://github.com/mattpocock/skills) |
 
 ```bash
-npx skills add mattpocock/skills --skill to-spec --skill prototype --skill diagnosing-bugs --skill research --skill teach -g
+npx skills add mattpocock/skills --skill to-spec --skill prototype --skill diagnosing-bugs --skill research --skill teach --skill grilling -g
 ```
 
 ---
@@ -207,6 +211,7 @@ npx skills add mattpocock/skills --skill to-spec --skill prototype --skill diagn
 | `generate-avatar` | Avatar de bot/agente em JSON (silhueta SVG + olhos) que o motor Open Bot Avatar transforma em boneco 3D animado | criar um mascote ou avatar para um agente a partir de um hobby, papel ou objeto | 🔧 | [DominikScholz/open-bot-avatar](https://github.com/DominikScholz/open-bot-avatar) |
 | `dream-loop` | Visual 3D de altíssima fidelidade em loop fechado: gera uma imagem-alvo, constrói o jogo/app/cena e um subagente crítico compara o screenshot com o alvo até bater | jogo, demo ou cena 3D (Three.js etc.) com acabamento visual muito alto | 🔧 | [achimala/dream-loop](https://github.com/achimala/dream-loop) |
 | `ui-ux-pro-max` **(+6)** | Suíte que **não alucina UI**: 84 estilos, 161 paletas, 99 regras de UX, tokens, slides, banners | escolher estilo/paleta ou planejar UI | 🟢 | [nextlevelbuilder](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
+| `components-build` | Regras para componente React reutilizável: composição, teclado, leitor de tela, estado e tokens. A parte de estilo supõe Tailwind | criar ou revisar botão, modal, abas | 🟢 | [nolly-studio/cult-ui](https://github.com/nolly-studio/cult-ui) |
 | `logo-generator` | Logos SVG (geométricos) + showcase via Gemini | gerar logo e variações de marca | 🔧 | [op7418](https://github.com/op7418) |
 | `canvas-design` | Arte estática em `.png`/`.pdf` (posters, criativos) | pedir poster ou arte estática | 🟢 | [Anthropic](https://github.com/anthropics/skills) |
 | `svg-design` | **Desenha logo e ícone direto em SVG** (sem gerar raster e sem API key): path, fill-rule, gradiente, máscara, ARIA, otimização — com 8 referências carregadas sob demanda | gerar ou editar logo/ícone vetorial; marca que precisa ser legível a 16px | 🟢 | [tryopendata/skills](https://github.com/tryopendata/skills) |
@@ -237,7 +242,7 @@ npx skills add mattpocock/skills --skill to-spec --skill prototype --skill diagn
 <a id="grp-motion"></a>
 ## 🎞️ Motion & animação
 
-**13 skills** pra fazer a interface se mexer com critério — 10 de [Emil Kowalski](https://github.com/emilkowalski/skills) (autor do **Sonner** e do **Vaul**, MIT) e 3 de [Raphael Salaja](https://github.com/raphaelsalaja/skill). — 🟢 **todas instrução pura** (rodam em qualquer Claude)
+**14 skills** pra fazer a interface se mexer com critério — 10 de [Emil Kowalski](https://github.com/emilkowalski/skills) (autor do **Sonner** e do **Vaul**, MIT) 3 de [Raphael Salaja](https://github.com/raphaelsalaja/skill) e 1 de [ibelick](https://github.com/ibelick/skills) (MIT). — 🟢 **todas instrução pura** (rodam em qualquer Claude)
 
 > ⚠️ **Este é o grupo com mais risco de rota ambígua do catálogo.** São muitas skills plausíveis pro mesmo pedido "anima essa UI". Use a régua da última coluna pra escolher — e se você já tem `gsap-*` ou o `impeccable` instalados, saiba que eles também disputam essa faixa.
 
@@ -256,6 +261,7 @@ npx skills add mattpocock/skills --skill to-spec --skill prototype --skill diagn
 | `12-principles-of-animation` | Audita movimento contra os **12 princípios da Disney** adaptados pra web; devolve achados em `arquivo:linha` | conferir se o movimento parece natural e orgânico | 🟢 | [raphaelsalaja](https://github.com/raphaelsalaja/skill) ⚠️ *sem licença declarada* |
 | `mastering-animate-presence` | Audita código **Motion/Framer Motion** contra as boas práticas de `AnimatePresence` | animação de **saída** não roda, modal some sem transição | 🟢 | [raphaelsalaja](https://github.com/raphaelsalaja/skill) ⚠️ *sem licença declarada* |
 | `pseudo-elements` | Audita CSS de **pseudo-elementos** (`::before`/`::after`/`::backdrop`) e o uso da **View Transitions API** | efeito de hover, camada decorativa, transição de página | 🟢 | [raphaelsalaja](https://github.com/raphaelsalaja/skill) ⚠️ *sem licença declarada* |
+| `fixing-motion-performance` | Acha o que faz a animação **engasgar** e mostra linha, motivo e conserto, sem trocar a biblioteca | animação travando, rolagem pesada | 🟢 | [ibelick/skills](https://github.com/ibelick/skills) |
 
 ```bash
 npx skills add emilkowalski/skills --skill animate      # troque pelo nome da skill
@@ -301,7 +307,7 @@ npx skills add https://github.com/raphaelsalaja/skill --skill 12-principles-of-a
 
 <a id="grp-marketing"></a>
 ## 📣 Marketing — pacote `coreyhaines31/marketingskills`
-27 skills de marketing de verdade (MIT, por [Corey Haines](https://github.com/coreyhaines31/marketingskills)). — 🟢 **todas instrução pura** (rodam em qualquer Claude)
+48 skills de marketing de verdade (MIT, por [Corey Haines](https://github.com/coreyhaines31/marketingskills)). — 🟢 **todas instrução pura** (rodam em qualquer Claude)
 
 **🎯 Conversão & retenção**
 | Skill | O que faz | Quando usar |
@@ -354,6 +360,31 @@ npx skills add https://github.com/raphaelsalaja/skill --skill 12-principles-of-a
 | `prospecting` | Monta lista de prospects (B2B / local) | montar lista de leads |
 | `sales-enablement` | Pitch decks, one-pager, tratamento de objeções | criar material de vendas |
 
+**➕ Também neste pacote (21)**
+| Skill | O que faz | Quando usar |
+|---|---|---|
+| `product-marketing` | Cria o arquivo de contexto (produto, público, posicionamento) que as outras do pacote leem | antes de usar qualquer outra do pacote |
+| `marketing-ideas` | 139 ideias de marketing para software, em 17 categorias | sem ideia do que tentar |
+| `marketing-council` | Conselho simulado de marqueteiros famosos opinando no seu plano | quer opiniões que discordem entre si |
+| `marketing-loops` | Rotinas de marketing que um agente repete toda semana ou por gatilho | transformar tarefa avulsa em rotina |
+| `ab-testing` | Desenha o teste antes de rodar: hipótese, métrica e tamanho de amostra | "vale testar duas versões?" |
+| `attribution` | Compara modelos de atribuição para dizer que esforço trouxe a conversão | "de onde veio esse cliente?" |
+| `signup` | Corta atrito do cadastro, campo a campo | muita gente larga o cadastro no meio |
+| `popups` | Popup, modal e barra que convertem sem irritar | capturar e-mail ou avisar oferta |
+| `churn-prevention` | Fluxo de cancelamento, cobrança que falhou e campanha de volta | cliente cancelando |
+| `lead-magnets` | Escolhe o que dar de graça em troca do e-mail | montar lista de contatos |
+| `free-tools` | Ferramenta grátis como canal de aquisição | calculadora ou gerador para atrair gente |
+| `copy-editing` | Melhora um texto pronto em 7 passadas, sem reescrever | o texto existe e está fraco |
+| `programmatic-seo` | Páginas de SEO em escala, com dado próprio e sem spam | muitas buscas parecidas para cobrir |
+| `site-architecture` | Hierarquia de páginas, menu, URLs e links internos | organizar ou reorganizar um site |
+| `directory-submissions` | Lista e controle de envio para diretórios de produto | lançamento, primeiros links |
+| `public-relations` | Imprensa espontânea: aproveitar notícia, pauta e contato com jornalista | aparecer na mídia sem pagar anúncio |
+| `influencer-marketing` | Parceria com criador do lado de quem paga: tipo, tamanho e acordo | contratar criador de conteúdo |
+| `co-marketing` | Acha e pontua empresas para campanha em conjunto | dividir público com outra marca |
+| `revops` | Etapas do lead e passagem do marketing para vendas | lead se perde entre os times |
+| `sms` | Programa de SMS: quando ganha do e-mail e quando perde | carrinho abandonado, aviso de pedido |
+| `video` | Compara as formas de fazer vídeo de marketing e as ferramentas. Não gera o vídeo | escolher o caminho antes de produzir |
+
 🧩 **Plugin, não skill: [social-media-skills](https://github.com/social-media-skills/skills)** (Frank Heijdenrijk, MIT). **106 skills** de social media: estratégia, escrita por formato (carrossel, thread, roteiro de Reel e TikTok, legenda), vídeo e imagem com ferramentas de IA (Kling, Veo 3, Runway, HeyGen, Suno, CapCut, Canva), crescimento por plataforma (Instagram, TikTok, LinkedIn, Pinterest, Threads, X, YouTube, Facebook), publicação e análise. Instrução pura. 🟢
 
 **Quando usar:** playbook de uma plataforma específica, prompt para uma ferramenta de IA de vídeo, imagem ou música, calendário e lote de conteúdo. Para estratégia e copy de growth, o pacote do Corey Haines acima continua sendo o ponto de partida.
@@ -363,6 +394,35 @@ npx skills add https://github.com/raphaelsalaja/skill --skill 12-principles-of-a
 /plugin marketplace add social-media-skills/skills
 /plugin install social-media-skills@social-media-skills
 ```
+
+---
+
+<a id="grp-redes"></a>
+## 📱 Redes sociais — pacote `blacktwist/social-media-skills`
+14 skills para planejar, escrever e medir posts, por [BlackTwist](https://github.com/blacktwist/social-media-skills) (MIT). — 🟢 **todas instrução pura**
+
+| Skill | O que faz | Quando usar |
+|---|---|---|
+| `social-media-context-sms` | Grava quem você é, para quem escreve e como soa; as outras 13 leem isso | primeiro uso do pacote |
+| `content-strategy-sms` | Pilares, temas e mistura de formatos | "não sei o que postar" |
+| `platform-strategy-sms` | Tática por rede: LinkedIn, X, Threads, Bluesky | escolher onde focar |
+| `content-calendar-sms` | Frequência, horários e produção em lote | montar o calendário |
+| `post-writer-sms` | Post avulso no formato de cada rede | escrever um post |
+| `thread-writer-sms` | Thread ou série com começo, meio e fim | assunto longo demais para um post |
+| `carousel-writer-sms` | Texto do carrossel, slide a slide | carrossel, antes do design |
+| `caption-writer-sms` | Legenda para foto e vídeo | a arte está pronta |
+| `hook-writer-sms` | Só a primeira linha | ninguém passa do começo |
+| `content-repurposer-sms` | Um conteúdo vira vários formatos | reaproveitar vídeo ou newsletter |
+| `performance-analyzer-sms` | Lê as métricas de cada post | "por que esse não rendeu?" |
+| `content-pattern-analyzer-sms` | Acha tema, formato e horário que funcionam | decidir o que parar de fazer |
+| `audience-growth-tracker-sms` | Explica a subida e a queda de seguidores | "por que perdi gente?" |
+| `optimization-advisor-sms` | Junta tudo e aponta a próxima ação | "e agora?" |
+
+```bash
+npx skills add blacktwist/social-media-skills --skill post-writer-sms   # troque pelo nome da skill
+```
+
+> 💡 As de análise citam a ferramenta do autor, mas funcionam com os números que você colar na conversa.
 
 ---
 
@@ -408,6 +468,64 @@ Metodologia de produto (MIT, por [Paweł Huryn / Product Compass](https://github
 | `intended-vs-implemented` | Audita o gap entre o que a spec diz e o que o código faz | auditar app construído por IA |
 | `shipping-artifacts` | Doc mínima pra um app AI-built ser revisável/auditável | preparar handoff ou auditoria |
 | `privacy-policy` | Rascunho de política de privacidade (LGPD/GDPR) | compliance pras lojas de app |
+
+**➕ Mais execução**
+| Skill | O que faz | Quando usar |
+|---|---|---|
+| `user-stories` | Quebra uma feature em "Como X, quero Y, para Z" | preparar o backlog |
+| `job-stories` | Mesma quebra, a partir da situação: "Quando X, quero Y" | o contexto importa mais que o papel |
+| `wwas` | Item de backlog em Por quê, O quê e Aceite | ligar cada tarefa ao objetivo |
+| `test-scenarios` | Roteiro de teste manual a partir da user story | antes de entregar a feature |
+| `release-notes` | Transforma commits ou PRD em nota de versão para o usuário | publicar uma versão |
+| `summarize-meeting` | Transcrição vira ata com decisões e responsáveis | depois da reunião |
+| `dummy-dataset` | Dados falsos e plausíveis em CSV, JSON ou SQL | demonstração ou teste |
+| `strategy-red-team` | Acha as afirmações que derrubam o plano se forem falsas | antes de aprovar uma estratégia |
+
+**➕ Mais discovery**
+| Skill | O que faz | Quando usar |
+|---|---|---|
+| `brainstorm-ideas-new` | Ideias para produto novo por três olhares: PM, design e engenharia | começo de produto |
+| `brainstorm-ideas-existing` | 15 ideias de feature para produto que já está no ar | próximo passo do produto |
+| `brainstorm-experiments-existing` | Experimentos baratos para produto no ar, com métrica e limite | validar antes de construir |
+| `identify-assumptions-existing` | Premissas arriscadas de uma feature em produto existente | antes de investir na feature |
+| `prioritize-assumptions` | Ordena premissas por impacto e risco | muitas dúvidas, pouco tempo |
+| `prioritize-features` | Escolhe as 5 principais de uma lista de ideias | backlog cheio |
+| `analyze-feature-requests` | Agrupa pedidos de usuário por tema | pedido chegando de todo lado |
+| `interview-script` | Roteiro de entrevista com usuário | antes de falar com gente |
+| `summarize-interview` | Ficha padrão de uma entrevista transcrita | depois da entrevista |
+| `metrics-dashboard` | Define as métricas de um painel de produto | "o que eu acompanho?" |
+
+**➕ Mais estratégia e mercado**
+| Skill | O que faz | Quando usar |
+|---|---|---|
+| `product-strategy` | Estratégia em 9 blocos | definir o rumo do produto |
+| `product-vision` | De 3 a 5 versões da visão, com a melhor escolhida | falta uma frase que una o time |
+| `startup-canvas` | Estratégia mais custo e receita, para produto novo | ideia no começo |
+| `monetization-strategy` | De 3 a 5 modelos de receita comparados | "como isso ganha dinheiro?" |
+| `swot-analysis` | SWOT com o cruzamento dos quadrantes | retrato rápido da situação |
+| `pestle-analysis` | Política, economia, sociedade, tecnologia, lei e ambiente | entrar em mercado novo |
+| `porters-five-forces` | Atratividade de um setor | "vale entrar nesse mercado?" |
+| `ansoff-matrix` | Opções de crescimento por produto e mercado | decidir por onde crescer |
+| `gtm-strategy` | Plano de lançamento: canais, mensagem, métricas e datas | preparar o lançamento |
+| `gtm-motions` | Dá nota a 7 formas de aquisição | escolher o canal principal |
+| `ideal-customer-profile` | Perfil do cliente ideal a partir de pesquisa | já existe dado de cliente |
+| `competitor-analysis` | Acha e compara 5 concorrentes diretos | conhecer o mercado |
+| `competitive-battlecard` | Ficha de venda contra um concorrente | o cliente citou o rival |
+| `positioning-ideas` | Cinco posicionamentos alternativos | produto parecido com todos |
+| `value-prop-statements` | Frases de proposta de valor por público | a proposta existe e falta a frase |
+
+**➕ Mais análise, pesquisa e documentos**
+| Skill | O que faz | Quando usar |
+|---|---|---|
+| `market-segments` | De 3 a 5 segmentos de mercado, com tamanho | escolher para quem vender |
+| `user-segmentation` | Agrupa quem já usa pelo comportamento | entender a base atual |
+| `user-personas` | 3 personas a partir de dados reais | pesquisa pronta na mão |
+| `sentiment-analysis` | Lê muito feedback e resume por público | avaliações de loja, respostas de pesquisa |
+| `ab-test-analysis` | Lê o resultado do teste e diz se dá para concluir | o teste terminou |
+| `sql-queries` | Pergunta de negócio vira SQL | consultar o banco |
+| `draft-nda` | Rascunho de acordo de sigilo. Revise com advogado | antes de abrir informação |
+| `grammar-check` | Acha erro de gramática, lógica e fluxo | revisar texto importante |
+| `review-resume` | Revisa currículo de Product Manager | vaga de PM |
 
 ---
 
@@ -500,7 +618,7 @@ A gêmea de código da `caveman`: a caveman enxuga a **prosa**, a ponytail enxug
 
 <a id="grp-video"></a>
 ## 🎬 Vídeo — pacote `remotion-dev/skills`
-Vídeo programático em React (8 skills, por [Remotion](https://github.com/remotion-dev/skills)). Reels, ads, vídeos data-driven. — 🔧 **todas precisam de ambiente** (Node/render → Claude Code)
+Vídeo programático em React (14 skills, por [Remotion](https://github.com/remotion-dev/skills)). Reels, ads, vídeos data-driven. — 🔧 **todas precisam de ambiente** (Node/render → Claude Code)
 
 | Skill | O que faz | Quando usar |
 |---|---|---|
@@ -511,6 +629,12 @@ Vídeo programático em React (8 skills, por [Remotion](https://github.com/remot
 | `remotion-captions` | Legendas/subtítulos animados (estilo Reels) | pôr legenda no vídeo |
 | `remotion-interactivity` | Deixa o vídeo editável/paramétrico no Studio | vídeo paramétrico ou editável |
 | `remotion-saas` | Arquitetura de apps/produtos com Remotion embutido | feature de vídeo dentro de um app |
+| `remotion-studio` | Abre a prévia do vídeo no Remotion Studio | ver o vídeo antes de exportar |
+| `remotion-maps` | Mapa animado dentro do vídeo | rota, viagem, localização |
+| `remotion-multimedia` | Lê e converte mídia dentro de um projeto Remotion | mexer em vídeo ou áudio no projeto |
+| `remotion-docs` | Busca na documentação oficial | dúvida de API ou componente |
+| `remotion-upgrade` | Atualiza o Remotion e os pacotes ligados a ele | projeto em versão antiga |
+| `remotion-license` | Explica a licença e quando ela é paga | antes de uso comercial |
 | `mediabunny` | Multimídia no browser (cortar, aparar, metadata de vídeo/áudio) | manipular mídia no navegador |
 
 > ⚠️ Licença da Remotion é **não-MIT**: a lib pede licença comercial acima de ~3 pessoas. Ver termos antes de uso em produção.
@@ -608,6 +732,34 @@ Instalar: comprar no [site do autor](https://matheusgobbi.com/skills) e seguir o
 
 ---
 
+<a id="grp-video-efeitos"></a>
+## 🎬 Vídeo — efeitos e filmes em código
+Sete skills avulsas, cada uma com um tipo de vídeo. — 🔧 **todas precisam de ambiente** (FFmpeg; a maioria pede Python)
+
+| Skill | Pra que serve | Quando usar | Onde | Fonte |
+|---|---|---|---|---|
+| `cinematic-film` | Um tema vira **documentário narrado**: uma câmera passeia por fotos, mapas e números, e cada golpe cai na palavra falada | "faz um documentário sobre…", vídeo no estilo Vox | 🔧 | [Moh4696/cinematic-skill](https://github.com/Moh4696/cinematic-skill) |
+| `match-cut` | Cortes rápidos com a **mesma forma travada no mesmo lugar**. Busca imagens de domínio público em museus e grava os créditos | "faz um match cut de círculos" | 🔧 | [thomasmillercarr/match-cut-skill](https://github.com/thomasmillercarr/match-cut-skill) ⚠️ *sem licença declarada* |
+| `ascii-video` | Refaz um vídeo com **letras coloridas**; também faz visualizador de música | "passa esse vídeo para ASCII" | 🔧 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent/tree/main/skills/creative/ascii-video) |
+| `dotfx` | Foto ou vídeo em **trama de pontos**: duas cores, LED, meio-tom, pixel. Mantém o som | "deixa em duas cores com pontinhos" | 🔧 | [thibaud360/dotfx](https://github.com/thibaud360/dotfx) |
+| `launch-video` | **Roteiro de vídeo de lançamento** de 30 a 45 s: 7 momentos e regras de prova real. Só instrução; não cuida de música | "trailer do meu produto" | 🔧 | [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) |
+| `motion-studio` | Uma frase vira **filme curto em código** (three.js, HTML, Blender): olha os próprios quadros e conserta o que parece falso | cena 3D ou motion livre a partir de uma ideia | 🔧 | [seeconever/motion-studio](https://github.com/seeconever/motion-studio) |
+| `dopamine` | A sua fala gravada vira filme de 20 a 60 s com cenas 3D, palavras gigantes e música na batida. 💳 *pack liberado para quem doa a uma ONG; gerar a pessoa por IA é pago à parte* | "um filme comigo falando" | 🔧 | [Gabriel Zim](https://gabrielzim.com.br/pack3D) |
+
+```bash
+npx skills add Moh4696/cinematic-skill --skill cinematic-film -g
+npx skills add NousResearch/hermes-agent --skill ascii-video -g
+npx skills add thibaud360/dotfx --skill dotfx -g
+npx skills add charlie947/motion-graphics-skills --skill launch-video -g
+npx skills add seeconever/motion-studio --skill motion-studio -g
+```
+
+`match-cut`: clone o repo e copie a pasta para `~/.claude/skills/match-cut`. `dopamine`: siga o guia do pack, na página do autor.
+
+> 💡 **Qual usar:** história real com mapa e fotos → `cinematic-film` · efeito sobre um vídeo pronto → `dotfx` ou `ascii-video` · abertura que prende → `match-cut` · lançamento caprichado, na batida da música → `video-de-lancamento`.
+
+---
+
 ## 🔬 Engenharia reversa de software — `morluto/rea`
 <a id="grp-software-reverso"></a>
 Desmonta app nativo, Electron/JS, pacote, firmware ou página web até o binário para explicar como uma feature funciona, por [morluto](https://github.com/morluto/rea) (MIT). — 🔧 **precisa de ambiente** (Node + o MCP `rea`)
@@ -654,6 +806,26 @@ O texto em CAIXA ALTA e o bloco de "terminal" em cada slide dão cara de conteú
 | `genmedia` / `genmedia-workflow` | Gera imagem/vídeo por IA (fal.ai), com pipeline multi-etapa | gerar imagem/vídeo por IA | 🔧 | [VoltAgent](https://github.com/VoltAgent/awesome-agent-skills) |
 | `typefully` | Agendar/publicar em X · LinkedIn · Threads · Bluesky · Mastodon | agendar post nas redes | 🔧 | [VoltAgent](https://github.com/VoltAgent/awesome-agent-skills) |
 | `gsap-core` / `gsap-react` / `gsap-scrolltrigger` / `gsap-timeline` | Animação web com GSAP (GreenSock) | animar UI, scroll animation | 🟢 | [VoltAgent](https://github.com/VoltAgent/awesome-agent-skills) |
+
+---
+
+<a id="grp-documentos"></a>
+## 📄 Documentos & notas
+
+| Skill | Pra que serve | Quando usar | Onde | Fonte |
+|---|---|---|---|---|
+| `docx` | Cria e edita Word: controle de alterações, comentários, formatação preservada | trabalhar com documento Word | 🔧 | [Anthropic](https://github.com/anthropics/skills) |
+| `academic-pptx` | Apresentação `.pptx` no método de consultoria: título que afirma, uma prova por slide, fontes | apresentação formal, defesa, pitch | 🔧 | [Gabberflast/academic-pptx-skill](https://github.com/Gabberflast/academic-pptx-skill) |
+| `obsidian-markdown` | A escrita própria do Obsidian: links entre notas, callouts, propriedades | escrever ou editar nota do cofre | 🟢 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) |
+| `obsidian-bases` | Arquivos `.base`: tabelas, cartões e fórmulas sobre as notas | "tabela das minhas notas de X" | 🟢 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) |
+| `json-canvas` | Arquivos `.canvas`: quadro com notas, links e setas | mapa mental dentro do Obsidian | 🟢 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) |
+| `obsidian-cli` | Comanda o Obsidian aberto pela linha de comando | "joga isso na nota de hoje" | 🔧 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) |
+| `defuddle` | Tira o texto limpo de uma página, sem menu e sem anúncio | ler artigo por link | 🔧 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) |
+
+```bash
+npx skills add obsidianmd/obsidian-skills --skill obsidian-markdown   # troque pelo nome da skill
+npx skills add Gabberflast/academic-pptx-skill
+```
 
 ---
 
@@ -720,6 +892,31 @@ Depois `/plugin` → Browse plugins → instale os que quiser.
 | `security-audit` | **Auditoria de segurança do código em 6 fases**: mapeia arquitetura e fronteiras de confiança, caça falhas por classe de ataque (web/auth, client-side, IA/LLM, cloud, supply chain, isolamento de dados, mobile), manda cada suspeita para um verificador novo tentar derrubar e entrega `findings.json` validado por schema + `REPORT.md` só com o que se confirmou. Rodadas são cumulativas. ⚠️ *Apesar do autor, não audita conta Cloudflare: serve para qualquer codebase; o fluxo completo usa vários subagentes* | "audita a segurança deste app", pen test, antes de abrir o app ao público | 🔧 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) |
 
 > 🧹 **Sobre as duas últimas:** é raro um catálogo de skills indicar skills que **removem** skills. `config-gc` e `skill-stocktake` são a ponta de saída — se você instala muita coisa (como quem lê este repo), elas evitam que o setup vire um depósito.
+
+---
+
+<a id="grp-seguranca"></a>
+## 🛡️ Segurança na prática — `mukul975/Anthropic-Cybersecurity-Skills`
+8 escolhidas de um pacote com mais de 800, por [mukul975](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) (Apache-2.0). O nome do repo cita a Anthropic, mas ele **não é oficial**.
+
+> ⚠️ **Só no que é seu ou com autorização por escrito.** Algumas atacam de verdade o sistema testado.
+
+| Skill | Pra que serve | Quando usar | Onde | Fonte |
+|---|---|---|---|---|
+| `implementing-secret-scanning-with-gitleaks` | Acha senha e chave no código e no histórico, e barra antes do commit | antes de abrir um repo ao público | 🔧 | [mukul975](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) |
+| `testing-api-for-broken-object-level-authorization` | Testa se um usuário consegue ler o dado de outro | depois de mexer em permissão | 🔧 | [mukul975](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) |
+| `exploiting-excessive-data-exposure-in-api` | Compara o que a API devolve com o que a tela mostra | antes de publicar o app | 🔧 | [mukul975](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) |
+| `detecting-malicious-npm-packages` | Examina pacote e lockfile atrás de código malicioso | antes de instalar dependência | 🔧 | [mukul975](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) |
+| `auditing-mcp-servers-for-tool-poisoning` | Procura instrução escondida e mudança suspeita em servidor MCP | antes de ligar um MCP | 🔧 | [mukul975](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) |
+| `securing-agentic-ai-tool-invocation` | Controles para agente que executa ação: lista permitida, aprovação e registro | agente com acesso a coisa real | 🟢 | [mukul975](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) |
+| `implementing-dmarc-dkim-spf-email-security` | Configura SPF, DKIM e DMARC sem derrubar a entrega | domínio novo, e-mail no spam | 🟢 | [mukul975](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) |
+| `validating-backup-integrity-for-recovery` | Restaura o backup num teste e confere | antes de uma migração grande | 🔧 | [mukul975](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) |
+
+```bash
+npx skills add mukul975/Anthropic-Cybersecurity-Skills --skill implementing-secret-scanning-with-gitleaks
+```
+
+> ⚠️ Não instale o pacote sem `--skill`: são centenas de skills disputando o mesmo contexto.
 
 ---
 
@@ -905,6 +1102,9 @@ bash install.sh xquads copy-squad     # só os que interessam
 | `prompt-engineer` | Engenharia/avaliação de prompt (chain-of-thought, few-shot, structured output) | criar e avaliar prompts/system prompts | 🟢 | [jeffallan/claude-skills](https://github.com/jeffallan/claude-skills) |
 | `skill-builder` | **Fábrica de skills**: transforma doc/repo/PDF/vídeo numa skill pronta (via MCP `skill-seekers`) | converter documentação em skill | 🔧 | [yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) |
 | `find-skills` | Descobrir e instalar novas skills | procurar skill pra uma tarefa | 🔧 | skills.sh |
+| `ara-compiler` | PDF, repo ou notas viram um material organizado: afirmações, conceitos e provas | estudar um assunto a fundo | 🔧 | [Orchestra-Research](https://github.com/Orchestra-Research/AI-Research-SKILLs) |
+| `ara-research-manager` | No fim da sessão, guarda decisões, testes e becos sem saída | fechar uma sessão de pesquisa | 🔧 | [Orchestra-Research](https://github.com/Orchestra-Research/AI-Research-SKILLs) |
+| `ara-rigor-reviewer` | Dá nota ao rigor de uma pesquisa em 6 pontos | antes de publicar ou decidir | 🔧 | [Orchestra-Research](https://github.com/Orchestra-Research/AI-Research-SKILLs) |
 
 ---
 
@@ -942,7 +1142,7 @@ Toda skill acima é obra dos autores abaixo. Este catálogo só organiza e recom
 | Fonte | O que traz | Licença | Instalar |
 |---|---|---|---|
 | [obra/superpowers](https://github.com/obra/superpowers) | Processo (brainstorming, TDD, debugging, planos) | ver repo | `/plugin marketplace add` |
-| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 27 skills de marketing | MIT | `npx skills add coreyhaines31/marketingskills@<skill>` |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 48 skills de marketing | MIT | `npx skills add coreyhaines31/marketingskills@<skill>` |
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | 10 skills de motion & design engineering (autor do Sonner/Vaul) | MIT | `npx skills add emilkowalski/skills --skill <skill>` |
 | [Leonxlnx/taste-skill-classics](https://github.com/Leonxlnx/taste-skill-classics) | 6 skills de direção estética anti-slop (a versão com dials + 5 direções fechadas) | MIT | `npx skills add https://github.com/Leonxlnx/taste-skill-classics --skill <skill>` |
 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 8 garimpadas de um harness de 300+ skills (auditoria, higiene de setup, Vite, demo em vídeo, doc viva, versão de MCP) | MIT | `npx skills add https://github.com/affaan-m/ECC --skill <skill>` |
@@ -990,6 +1190,20 @@ Toda skill acima é obra dos autores abaixo. Este catálogo só organiza e recom
 | [canva-sdks/canva-skills](https://github.com/canva-sdks/canva-skills) | 7 skills oficiais da Canva | Apache-2.0 | `/plugin marketplace add canva-sdks/canva-skills` |
 | [tenfoldmarc/carousel-suite-skill](https://github.com/tenfoldmarc/carousel-suite-skill) | Carrossel de Instagram renderizado em PNG (4) | ⚠️ sem licença declarada | clone + copiar as 4 pastas `carousel*` |
 | [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) | Plugin que corta custo por repositório (loop guard, corte de ferramentas, micro-skills) | Apache-2.0 | clone + `claude plugin marketplace add "$PWD/TokenEconomizer"` |
+| [blacktwist/social-media-skills](https://github.com/blacktwist/social-media-skills) | 14 skills de redes sociais | MIT | `npx skills add blacktwist/social-media-skills --skill <skill>` |
+| [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 5 skills de Obsidian (oficial) | MIT | `npx skills add obsidianmd/obsidian-skills --skill <skill>` |
+| [Gabberflast/academic-pptx-skill](https://github.com/Gabberflast/academic-pptx-skill) | Apresentação formal em .pptx | MIT | `npx skills add Gabberflast/academic-pptx-skill` |
+| [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | 8 skills de segurança (não é oficial) | Apache-2.0 | `npx skills add mukul975/Anthropic-Cybersecurity-Skills --skill <skill>` |
+| [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | 3 skills de pesquisa (ARA) | MIT | clone + copiar as pastas de `22-agent-native-research-artifact/` |
+| [nolly-studio/cult-ui](https://github.com/nolly-studio/cult-ui) | `components-build` | MIT | `npx skills add nolly-studio/cult-ui --skill components-build` |
+| [ibelick/skills](https://github.com/ibelick/skills) | `fixing-motion-performance` | MIT | `npx skills add ibelick/skills --skill fixing-motion-performance` |
+| [Moh4696/cinematic-skill](https://github.com/Moh4696/cinematic-skill) | `cinematic-film` | MIT | `npx skills add Moh4696/cinematic-skill --skill cinematic-film` |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `ascii-video` | MIT | `npx skills add NousResearch/hermes-agent --skill ascii-video` |
+| [thibaud360/dotfx](https://github.com/thibaud360/dotfx) | `dotfx` | MIT | `npx skills add thibaud360/dotfx --skill dotfx` |
+| [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | `launch-video` | MIT | `npx skills add charlie947/motion-graphics-skills --skill launch-video` |
+| [seeconever/motion-studio](https://github.com/seeconever/motion-studio) | `motion-studio` | MIT | `npx skills add seeconever/motion-studio --skill motion-studio` |
+| [thomasmillercarr/match-cut-skill](https://github.com/thomasmillercarr/match-cut-skill) | `match-cut` | ⚠️ sem licença declarada | clone + copiar a pasta |
+| [Gabriel Zim](https://gabrielzim.com.br/pack3D) | `dopamine` (Pack Skill 3D) | 💳 liberado por doação; não redistribua | página do autor |
 | [pbakaus](https://github.com/pbakaus) (impeccable) · [alchaincyf](https://github.com/alchaincyf) (huashu-design) · [op7418](https://github.com/op7418) (logo-generator) · [nidhinjs](https://github.com/nidhinjs) (prompt-master) · [mvanhorn](https://github.com/mvanhorn) (last30days) · [Hardik Pandya](https://hvpandya.com) (stop-slop) | Design, prompt, research, texto | ver cada repo | via skills.sh |
 
 > As licenças variam. Antes de usar comercialmente, cheque a licença no repositório de origem — em especial Remotion (não-MIT) e as integrações que exigem conta paga (fal, stripe, sentry).
