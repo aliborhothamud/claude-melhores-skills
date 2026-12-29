@@ -210,7 +210,7 @@ npx skills add mattpocock/skills --skill to-spec --skill prototype --skill diagn
 | `huashu-design` | Design HTML-native: protótipos hi-fi, decks, animações, export MP4/GIF/PDF/PPTX | protótipo, deck, animação, export MP4 | 🔧 | [alchaincyf](https://github.com/alchaincyf) |
 | `generate-avatar` | Avatar de bot/agente em JSON (silhueta SVG + olhos) que o motor Open Bot Avatar transforma em boneco 3D animado | criar um mascote ou avatar para um agente a partir de um hobby, papel ou objeto | 🔧 | [DominikScholz/open-bot-avatar](https://github.com/DominikScholz/open-bot-avatar) |
 | `dream-loop` | Visual 3D de altíssima fidelidade em loop fechado: gera uma imagem-alvo, constrói o jogo/app/cena e um subagente crítico compara o screenshot com o alvo até bater | jogo, demo ou cena 3D (Three.js etc.) com acabamento visual muito alto | 🔧 | [achimala/dream-loop](https://github.com/achimala/dream-loop) |
-| `ui-ux-pro-max` **(+6)** | Suíte que **não alucina UI**: 84 estilos, 161 paletas, 99 regras de UX, tokens, slides, banners | escolher estilo/paleta ou planejar UI | 🟢 | [nextlevelbuilder](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
+| `ui-ux-pro-max` **(+6)** | Suíte que **não alucina UI**: 80 estilos, 194 paletas, 141 regras de UX, tokens, slides, banners | escolher estilo/paleta ou planejar UI | 🟢 | [nextlevelbuilder](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
 | `components-build` | Regras para componente React reutilizável: composição, teclado, leitor de tela, estado e tokens. A parte de estilo supõe Tailwind | criar ou revisar botão, modal, abas | 🟢 | [nolly-studio/cult-ui](https://github.com/nolly-studio/cult-ui) |
 | `logo-generator` | Logos SVG (geométricos) + showcase via Gemini | gerar logo e variações de marca | 🔧 | [op7418](https://github.com/op7418) |
 | `canvas-design` | Arte estática em `.png`/`.pdf` (posters, criativos) | pedir poster ou arte estática | 🟢 | [Anthropic](https://github.com/anthropics/skills) |
@@ -1181,7 +1181,7 @@ Toda skill acima é obra dos autores abaixo. Este catálogo só organiza e recom
 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Economia de token (caveman, commit, review, compress, cavecrew, stats) | MIT | `npx -y github:JuliusBrussee/caveman` |
 | [makenotion/claude-code-notion-plugin](https://github.com/makenotion/claude-code-notion-plugin) | Skills do Notion | ver repo | ver repo |
 | [jeffallan/claude-skills](https://github.com/jeffallan/claude-skills) | Dev specialists (react-expert, typescript-pro, secure-code-guardian, prompt-engineer) | ver repo | `npx skills add jeffallan/claude-skills@<skill>` |
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Suíte de UI/UX (não alucina interface) | ver repo | via skills.sh |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Suíte de UI/UX (não alucina interface) | MIT | via skills.sh |
 | [yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) | Fábrica de skills (skill-builder / MCP) | ver repo | ver repo |
 | [Anthropic](https://github.com/anthropics/skills) | frontend-design, canvas-design (oficiais) | Apache 2.0 | vêm com o Claude Code |
 | [anthropics/claude-for-legal](https://github.com/anthropics/claude-for-legal) | 151 skills legais em 12 plugins (oficial) | ver repo | `/plugin marketplace add anthropics/claude-for-legal` |
