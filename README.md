@@ -1,6 +1,6 @@
 # 🧩 claude-melhores-skills
 
-**Curadoria em português das melhores _skills_ pro [Claude](https://claude.com)** — **~537 skills curadas em 30 frentes de trabalho**: o que instalar, pra que serve e quando usar. Funciona no Claude (app e web) e no Claude Code (veja a [matriz de compatibilidade](#-onde-cada-skill-funciona)). Anos de "qual skill presta?" resolvidos numa lista só.
+**Curadoria em português das melhores _skills_ pro [Claude](https://claude.com)** — **~539 skills curadas em 30 frentes de trabalho**: o que instalar, pra que serve e quando usar. Funciona no Claude (app e web) e no Claude Code (veja a [matriz de compatibilidade](#-onde-cada-skill-funciona)). Anos de "qual skill presta?" resolvidos numa lista só.
 
 > [!IMPORTANT]
 > Este repo é um **catálogo**, não um re-host. Cada skill aponta pro **repositório original do autor** — o crédito, o código e a licença são de quem criou. Você instala **direto da fonte**. Aqui mora só a curadoria (o que vale a pena e por quê).
@@ -25,7 +25,7 @@
 | 🧠 [Produtividade de founder](#grp-produtividade) | 7 | foco, weekly review, roast de ideia, gate de reunião |
 | 🦴 [Economia de tokens](#grp-tokens) | 7 | cortar custo de output e fazer o contexto durar mais |
 | ✂️ [Código enxuto](#grp-enxuto) | 2 | o agente escrever o mínimo que resolve e dizer o que pulou |
-| 🎬 [Vídeo](#grp-video) | 39 | Reels/ads programáticos — em React (Remotion) ou em HTML (HyperFrames) —, filme 3D, efeitos e corte de gravação, e engenharia reversa de vídeo pronto |
+| 🎬 [Vídeo](#grp-video) | 41 | Reels/ads programáticos — em React (Remotion) ou em HTML (HyperFrames) —, filme 3D, efeitos e corte de gravação, e engenharia reversa de vídeo pronto |
 | 🖼️ [Carrossel renderizado](#grp-carrossel) | 4 | carrossel de Instagram pronto em PNG, com template da sua marca |
 | 🔌 [Integrações & mídia IA](#grp-integracoes) | 7 | fal, stripe, sentry, GSAP, agendar posts |
 | 📄 [Documentos & notas](#grp-documentos) | 7 | Word, apresentação formal e Obsidian |
@@ -97,7 +97,7 @@ Mas **rodar em todo lugar ≠ funcionar em todo lugar** — depende do que a ski
 | **Design — geração** (frontend-design, canvas-design, ui-ux-pro-max) | ✅ | ✅ |
 | **Prompt** (prompt-master, prompt-engineer) · **GSAP** | ✅ | ✅ |
 | **Design com hook/deps** (impeccable, huashu-design, logo-generator) | ✅ | ❌ |
-| **Vídeo** (Remotion 14 · HyperFrames 7 · Luz, câmera, prompt 7 · efeitos e filmes 7) | ✅ | ❌ |
+| **Vídeo** (Remotion 14 · HyperFrames 7 · Luz, câmera, prompt 7 · efeitos e filmes 9) | ✅ | ❌ |
 | **Browser/testes** (webapp-testing) | ✅ | ❌ |
 | **Research local** (last30days) | ✅ | ❌ |
 | **Diagramas** (diagram-design, anatomy) | ✅ | ❌ |
@@ -734,7 +734,7 @@ Instalar: comprar no [site do autor](https://matheusgobbi.com/skills) e seguir o
 
 <a id="grp-video-efeitos"></a>
 ## 🎬 Vídeo — efeitos e filmes em código
-Sete skills avulsas, cada uma com um tipo de vídeo. — 🔧 **todas precisam de ambiente** (FFmpeg; a maioria pede Python)
+Nove skills avulsas, cada uma com um tipo de vídeo. — 🔧 **todas precisam de ambiente** (quase todas pedem FFmpeg; a maioria, Python)
 
 | Skill | Pra que serve | Quando usar | Onde | Fonte |
 |---|---|---|---|---|
@@ -744,6 +744,8 @@ Sete skills avulsas, cada uma com um tipo de vídeo. — 🔧 **todas precisam d
 | `dotfx` | Foto ou vídeo em **trama de pontos**: duas cores, LED, meio-tom, pixel. Mantém o som | "deixa em duas cores com pontinhos" | 🔧 | [thibaud360/dotfx](https://github.com/thibaud360/dotfx) |
 | `launch-video` | **Roteiro de vídeo de lançamento** de 30 a 45 s: 7 momentos e regras de prova real. Só instrução; não cuida de música | "trailer do meu produto" | 🔧 | [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) |
 | `motion-studio` | Uma frase vira **filme curto em código** (three.js, HTML, Blender): olha os próprios quadros e conserta o que parece falso | cena 3D ou motion livre a partir de uma ideia | 🔧 | [seeconever/motion-studio](https://github.com/seeconever/motion-studio) |
+| `papercraft` | Um **mundo de livro pop-up**: peças de papel que se levantam em dobradiça, sombra macia e cara de miniatura. Sai vídeo (9:16, 16:9, quadrado, 4K), cena interativa, página ou jogo | "faz essa cena em papel", "estilo livro pop-up" | 🔧 | [xikhar/papercraft](https://github.com/xikhar/papercraft) |
+| `line-art-animation` | **Desenho de traço fino que se mexe**, em SVG: gente que anda, corre e pedala, rua com vento, dia e noite. Vira parte de um site ou vídeo | "animação de traço", "uma ruazinha viva desenhada à caneta" | 🔧 | [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) |
 | `dopamine` | A sua fala gravada vira filme de 20 a 60 s com cenas 3D, palavras gigantes e música na batida. 💳 *pack liberado para quem doa a uma ONG; gerar a pessoa por IA é pago à parte* | "um filme comigo falando" | 🔧 | [Gabriel Zim](https://gabrielzim.com.br/pack3D) |
 
 ```bash
@@ -752,11 +754,27 @@ npx skills add NousResearch/hermes-agent --skill ascii-video -g
 npx skills add thibaud360/dotfx --skill dotfx -g
 npx skills add charlie947/motion-graphics-skills --skill launch-video -g
 npx skills add seeconever/motion-studio --skill motion-studio -g
+npx skills add xikhar/papercraft -g
 ```
 
 `match-cut`: clone o repo e copie a pasta para `~/.claude/skills/match-cut`. `dopamine`: siga o guia do pack, na página do autor.
 
-> 💡 **Qual usar:** história real com mapa e fotos → `cinematic-film` · efeito sobre um vídeo pronto → `dotfx` ou `ascii-video` · abertura que prende → `match-cut` · lançamento caprichado, na batida da música → `video-de-lancamento`.
+`line-art-animation` é instalada a partir do clone, que precisa ficar no lugar (Node 22.18 ou mais novo):
+
+```bash
+git clone https://github.com/JDhruv14/line-art-animation.git
+claude plugin marketplace add "$PWD/line-art-animation"
+claude plugin install line-art-animation@line-art-animation-kit
+```
+
+🧩 **Plugin, não skill: [animation-skills](https://github.com/artemnovitckii/claude-animation-skills)** (artemnovitckii, MIT). **16 estilos de cena vertical** feitos em código, sem gerador pago: colagem de papel com mapa (`vox`), gráfico que se desenha (`graph`), rota no mapa em 3D (`map-route`), vista explodida de um aparelho (`breakdown`), espaço em vetor (`kurzgesagt`), palitinho (`stick-figure`), traço preto e branco (`dan-koe`, `minimalistic-graphics`) e cenas com cara de jogo antigo ou de blocos (`ps2`, `low-poly`, `sims`, `roblox`, `minecraft`), entre outros. Você chama pelo nome, como `/animation-skills:graph`. 🔧 Só Claude Code, com FFmpeg e Node; na primeira vez ele baixa o que falta. A voz automática é opcional, pesa cerca de 1 GB e só serve ao palitinho e ao "e se?" em 3D.
+
+```bash
+/plugin marketplace add artemnovitckii/claude-animation-skills
+/plugin install animation-skills@claude-animation-skills
+```
+
+> 💡 **Qual usar:** história real com mapa e fotos → `cinematic-film` · efeito sobre um vídeo pronto → `dotfx` ou `ascii-video` · abertura que prende → `match-cut` · história em miniatura de papel → `papercraft` · mapa, gráfico ou vista explodida para um Reel → `animation-skills` · lançamento caprichado, na batida da música → `video-de-lancamento`.
 
 ---
 
@@ -1202,6 +1220,9 @@ Toda skill acima é obra dos autores abaixo. Este catálogo só organiza e recom
 | [thibaud360/dotfx](https://github.com/thibaud360/dotfx) | `dotfx` | MIT | `npx skills add thibaud360/dotfx --skill dotfx` |
 | [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | `launch-video` | MIT | `npx skills add charlie947/motion-graphics-skills --skill launch-video` |
 | [seeconever/motion-studio](https://github.com/seeconever/motion-studio) | `motion-studio` | MIT | `npx skills add seeconever/motion-studio --skill motion-studio` |
+| [xikhar/papercraft](https://github.com/xikhar/papercraft) | `papercraft` | MIT | `npx skills add xikhar/papercraft` |
+| [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) | `line-art-animation` | MIT | clone + `claude plugin marketplace add "$PWD/line-art-animation"` |
+| [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | Plugin com 16 estilos de cena para Reel | MIT | `/plugin marketplace add artemnovitckii/claude-animation-skills` |
 | [thomasmillercarr/match-cut-skill](https://github.com/thomasmillercarr/match-cut-skill) | `match-cut` | ⚠️ sem licença declarada | clone + copiar a pasta |
 | [Gabriel Zim](https://gabrielzim.com.br/pack3D) | `dopamine` (Pack Skill 3D) | 💳 liberado por doação; não redistribua | página do autor |
 | [pbakaus](https://github.com/pbakaus) (impeccable) · [alchaincyf](https://github.com/alchaincyf) (huashu-design) · [op7418](https://github.com/op7418) (logo-generator) · [nidhinjs](https://github.com/nidhinjs) (prompt-master) · [mvanhorn](https://github.com/mvanhorn) (last30days) · [Hardik Pandya](https://hvpandya.com) (stop-slop) | Design, prompt, research, texto | ver cada repo | via skills.sh |
