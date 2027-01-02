@@ -1,6 +1,6 @@
 # 🧩 claude-melhores-skills
 
-**Curadoria em português das melhores _skills_ pro [Claude](https://claude.com)** — **~539 skills curadas em 30 frentes de trabalho**: o que instalar, pra que serve e quando usar. Funciona no Claude (app e web) e no Claude Code (veja a [matriz de compatibilidade](#-onde-cada-skill-funciona)). Anos de "qual skill presta?" resolvidos numa lista só.
+**Curadoria em português das melhores _skills_ pro [Claude](https://claude.com)** — **~551 skills curadas em 30 frentes de trabalho**: o que instalar, pra que serve e quando usar. Funciona no Claude (app e web) e no Claude Code (veja a [matriz de compatibilidade](#-onde-cada-skill-funciona)). Anos de "qual skill presta?" resolvidos numa lista só.
 
 > [!IMPORTANT]
 > Este repo é um **catálogo**, não um re-host. Cada skill aponta pro **repositório original do autor** — o crédito, o código e a licença são de quem criou. Você instala **direto da fonte**. Aqui mora só a curadoria (o que vale a pena e por quê).
@@ -25,7 +25,7 @@
 | 🧠 [Produtividade de founder](#grp-produtividade) | 7 | foco, weekly review, roast de ideia, gate de reunião |
 | 🦴 [Economia de tokens](#grp-tokens) | 7 | cortar custo de output e fazer o contexto durar mais |
 | ✂️ [Código enxuto](#grp-enxuto) | 2 | o agente escrever o mínimo que resolve e dizer o que pulou |
-| 🎬 [Vídeo](#grp-video) | 41 | Reels/ads programáticos — em React (Remotion) ou em HTML (HyperFrames) —, filme 3D, efeitos e corte de gravação, e engenharia reversa de vídeo pronto |
+| 🎬 [Vídeo](#grp-video) | 53 | Reels/ads programáticos — em React (Remotion) ou em HTML (HyperFrames) —, filme 3D, efeitos e corte de gravação, e engenharia reversa de vídeo pronto |
 | 🖼️ [Carrossel renderizado](#grp-carrossel) | 4 | carrossel de Instagram pronto em PNG, com template da sua marca |
 | 🔌 [Integrações & mídia IA](#grp-integracoes) | 7 | fal, stripe, sentry, GSAP, agendar posts |
 | 📄 [Documentos & notas](#grp-documentos) | 7 | Word, apresentação formal e Obsidian |
@@ -734,7 +734,7 @@ Instalar: comprar no [site do autor](https://matheusgobbi.com/skills) e seguir o
 
 <a id="grp-video-efeitos"></a>
 ## 🎬 Vídeo — efeitos e filmes em código
-Nove skills avulsas, cada uma com um tipo de vídeo. — 🔧 **todas precisam de ambiente** (quase todas pedem FFmpeg; a maioria, Python)
+21 skills avulsas, cada uma com um tipo de vídeo. — 🔧 **quase todas precisam de ambiente** (a maioria pede FFmpeg; muitas, Python ou Node)
 
 | Skill | Pra que serve | Quando usar | Onde | Fonte |
 |---|---|---|---|---|
@@ -746,6 +746,14 @@ Nove skills avulsas, cada uma com um tipo de vídeo. — 🔧 **todas precisam d
 | `motion-studio` | Uma frase vira **filme curto em código** (three.js, HTML, Blender): olha os próprios quadros e conserta o que parece falso | cena 3D ou motion livre a partir de uma ideia | 🔧 | [seeconever/motion-studio](https://github.com/seeconever/motion-studio) |
 | `papercraft` | Um **mundo de livro pop-up**: peças de papel que se levantam em dobradiça, sombra macia e cara de miniatura. Sai vídeo (9:16, 16:9, quadrado, 4K), cena interativa, página ou jogo | "faz essa cena em papel", "estilo livro pop-up" | 🔧 | [xikhar/papercraft](https://github.com/xikhar/papercraft) |
 | `line-art-animation` | **Desenho de traço fino que se mexe**, em SVG: gente que anda, corre e pedala, rua com vento, dia e noite. Vira parte de um site ou vídeo | "animação de traço", "uma ruazinha viva desenhada à caneta" | 🔧 | [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) |
+| `make-the-film` | O **processo de um filme curto**: achar a ideia, testar a maior dúvida, montar um rascunho inteiro cedo, olhar e consertar. Só instrução | "faz um filme curto sobre…" | 🟢 | [JamesDimachkie/make-the-film](https://github.com/JamesDimachkie/make-the-film) |
+| `cinetic-studio` | Dirige e finaliza **motion com tipografia forte**: passagens de cena, ritmo, som e revisão quadro a quadro | "motion de lançamento", "tipografia animada" | 🔧 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) |
+| `cinetic` | Kit de peças em **Remotion**, do mesmo autor: cenas, transições e ferramentas de montagem | montar motion em React | 🔧 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) |
+| `cinecode` | **Curta, anúncio ou clipe** todo em código, com você escolhendo estilo e música. ⚠️ *traz um vigia (hooks) que roda enquanto a skill está ativa; leia o `SKILL.md` antes* | "faz um curta", "clipe com a minha música" | 🔧 | [sarpstar/cinecode](https://github.com/sarpstar/cinecode) |
+| `rudywizz-motion` | Motor de **motion vertical**: títulos, rota no mapa, corrida de barras e legendas, com câmera e cor à parte | "mapa animado com rota", "corrida de barras" | 🔧 | [Rudywizz/rudywizz-motion](https://github.com/Rudywizz/rudywizz-motion) |
+| `threejs-cinematic-scenes` | Uma imagem de referência vira **cena 3D com lente de cinema**, luz de fim de tarde e corte na música | "cena 3D com cara de cinema" | 🟢 | [michaelheina/threejs-cinematic-skill-for-agents](https://github.com/michaelheina/threejs-cinematic-skill-for-agents) |
+| `3d-showdeck` | **Apresentação em 3D** num arquivo HTML só, sem internet, conferida por 22 itens | "apresentação em 3D", "keynote com cara de filme" | 🔧 | [dr-jun/3d-showdeck](https://github.com/dr-jun/3d-showdeck) |
+| `vitrine-*` (5) | **Cena 3D em tempo real**: direção de arte (`-director`), materiais e luz em WebGPU (`-threejs-webgpu`), peças no Blender (`-blender`), som no espaço (`-soundscape`) e conferência visual (`-visual-qa`) | "critica esta cena 3D", "vidro mais real" | 🔧 | [felixpy/vitrine](https://github.com/felixpy/vitrine) |
 | `dopamine` | A sua fala gravada vira filme de 20 a 60 s com cenas 3D, palavras gigantes e música na batida. 💳 *pack liberado para quem doa a uma ONG; gerar a pessoa por IA é pago à parte* | "um filme comigo falando" | 🔧 | [Gabriel Zim](https://gabrielzim.com.br/pack3D) |
 
 ```bash
@@ -756,6 +764,8 @@ npx skills add charlie947/motion-graphics-skills --skill launch-video -g
 npx skills add seeconever/motion-studio --skill motion-studio -g
 npx skills add xikhar/papercraft -g
 ```
+
+As de `make-the-film` até `vitrine-*` na tabela: clone o repositório da coluna Fonte e copie a pasta que tem o `SKILL.md` para `~/.claude/skills/<nome da skill>`. A `rudywizz-motion` pede ainda um `npm install` dentro da pasta dela.
 
 `match-cut`: clone o repo e copie a pasta para `~/.claude/skills/match-cut`. `dopamine`: siga o guia do pack, na página do autor.
 
@@ -774,7 +784,7 @@ claude plugin install line-art-animation@line-art-animation-kit
 /plugin install animation-skills@claude-animation-skills
 ```
 
-> 💡 **Qual usar:** história real com mapa e fotos → `cinematic-film` · efeito sobre um vídeo pronto → `dotfx` ou `ascii-video` · abertura que prende → `match-cut` · história em miniatura de papel → `papercraft` · mapa, gráfico ou vista explodida para um Reel → `animation-skills` · lançamento caprichado, na batida da música → `video-de-lancamento`.
+> 💡 **Qual usar:** filme a partir de um pedido aberto → `make-the-film` · rota no mapa ou barras em pé → `rudywizz-motion` · só a cena 3D → `threejs-cinematic-scenes` ou `vitrine-*` · história real com mapa e fotos → `cinematic-film` · efeito sobre um vídeo pronto → `dotfx` ou `ascii-video` · abertura que prende → `match-cut` · história em miniatura de papel → `papercraft` · mapa, gráfico ou vista explodida para um Reel → `animation-skills` · lançamento caprichado, na batida da música → `video-de-lancamento`.
 
 ---
 
@@ -1222,6 +1232,13 @@ Toda skill acima é obra dos autores abaixo. Este catálogo só organiza e recom
 | [seeconever/motion-studio](https://github.com/seeconever/motion-studio) | `motion-studio` | MIT | `npx skills add seeconever/motion-studio --skill motion-studio` |
 | [xikhar/papercraft](https://github.com/xikhar/papercraft) | `papercraft` | MIT | `npx skills add xikhar/papercraft` |
 | [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) | `line-art-animation` | MIT | clone + `claude plugin marketplace add "$PWD/line-art-animation"` |
+| [JamesDimachkie/make-the-film](https://github.com/JamesDimachkie/make-the-film) | `make-the-film` | Apache-2.0 | clone e copie a pasta da skill para `~/.claude/skills/` |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | `cinetic`, `cinetic-studio` | MIT | clone e copie a pasta da skill para `~/.claude/skills/` |
+| [sarpstar/cinecode](https://github.com/sarpstar/cinecode) | `cinecode` | MIT | clone e copie a pasta da skill para `~/.claude/skills/` |
+| [Rudywizz/rudywizz-motion](https://github.com/Rudywizz/rudywizz-motion) | `rudywizz-motion` | MIT | clone e copie a pasta da skill para `~/.claude/skills/` |
+| [michaelheina/threejs-cinematic-skill-for-agents](https://github.com/michaelheina/threejs-cinematic-skill-for-agents) | `threejs-cinematic-scenes` | MIT | clone e copie a pasta da skill para `~/.claude/skills/` |
+| [dr-jun/3d-showdeck](https://github.com/dr-jun/3d-showdeck) | `3d-showdeck` | MIT | clone e copie a pasta da skill para `~/.claude/skills/` |
+| [felixpy/vitrine](https://github.com/felixpy/vitrine) | 5 skills `vitrine-*` | MIT | clone e copie a pasta da skill para `~/.claude/skills/` |
 | [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | Plugin com 16 estilos de cena para Reel | MIT | `/plugin marketplace add artemnovitckii/claude-animation-skills` |
 | [thomasmillercarr/match-cut-skill](https://github.com/thomasmillercarr/match-cut-skill) | `match-cut` | ⚠️ sem licença declarada | clone + copiar a pasta |
 | [Gabriel Zim](https://gabrielzim.com.br/pack3D) | `dopamine` (Pack Skill 3D) | 💳 liberado por doação; não redistribua | página do autor |
